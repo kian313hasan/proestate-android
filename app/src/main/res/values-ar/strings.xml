@@ -1,0 +1,202 @@
+<resources>
+    <!-- App & General -->
+    <string name="app_name">برو إستيت</string>
+    <string name="app_tagline">نظام إدارة العقارات الذكي</string>
+    <string name="confirm">تأكيد</string>
+    <string name="cancel">إلغاء</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="save">حفظ</string>
+    <string name="email_placeholder">name@company.com</string>
+    <string name="currency_code_placeholder">USD, SAR, EUR</string>
+
+    <!-- Language Names (for display in language selector) -->
+    <string name="language_arabic_display">العربية</string>
+    <string name="language_persian_display">الفارسية</string>
+    <string name="language_english_display">الإنجليزية</string>
+    <string name="language_arabic_native">العربية</string>
+    <string name="language_persian_native">فارسی</string>
+    <string name="language_english_native">English</string>
+
+    <!-- Auth & Login -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="register_title">إنشاء حساب جديد</string>
+    <string name="login_email_hint">البريد الإلكتروني</string>
+    <string name="login_password_hint">كلمة المرور</string>
+    <string name="full_name">الاسم الكامل</string>
+    <string name="full_name_hint">مثال: أحمد علي</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="register_button">تسجيل حساب جديد</string>
+    <string name="toggle_to_register">ليس لديك حساب؟ إنشاء حساب جديد</string>
+    <string name="toggle_to_login">لديك حساب بالفعل؟ تسجيل الدخول</string>
+    <string name="show_password">عرض</string>
+    <string name="hide_password">إخفاء</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password">هل نسيت كلمة المرور؟</string>
+    <string name="forgot_password_title">استعادة كلمة المرور</string>
+    <string name="forgot_password_desc">أدخل بريدك الإلكتروني لاستلام رابط إعادة تعيين كلمة المرور.</string>
+    <string name="send_reset_link">إرسال رابط الاستعادة</string>
+    <string name="reset_link_sent">تم إرسال رابط استعادة كلمة المرور إلى بريدك الإلكتروني بنجاح!</string>
+
+    <!-- Organization Setup -->
+    <string name="organization_select">اختيار المؤسسة</string>
+    <string name="organization_create">إنشاء مؤسسة جديدة</string>
+    <string name="org_select_subtitle">اختر المؤسسة العقارية للوصول إلى بياناتها</string>
+    <string name="no_org_found">لا توجد أي مؤسسة عقارية مسجلة لحسابك حالياً.</string>
+    <string name="create_first_org_hint">ابدأ بإنشاء مؤسستك العقارية الأولى لتفعيل النظام.</string>
+    <string name="enter_org">دخول</string>
+    <string name="role_label">الدور</string>
+    <string name="currency_label">العملة</string>
+    <string name="create_org_dialog_title">إنشاء مؤسسة عقارية جديدة</string>
+    <string name="org_name_label">اسم المؤسسة أو المكتب العقاري</string>
+    <string name="org_name_hint">مثال: مؤسسة النخبة العقارية</string>
+    <string name="default_currency_label">رمز العملة الافتراضية (3 أحرف)</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_properties">العقارات</string>
+    <string name="nav_leases">العقود</string>
+    <string name="nav_finance">المالية</string>
+
+    <!-- Dashboard -->
+    <string name="occupancy_rate">نسبة الإشغال</string>
+    <string name="total_properties">إجمالي العقارات</string>
+    <string name="total_units">إجمالي الوحدات</string>
+    <string name="occupied_units">المؤجرة</string>
+    <string name="vacant_units">الشاغرة</string>
+    <string name="financial_overview">المؤشرات المالية</string>
+    <string name="collected_revenue">الإيرادات المحصلة</string>
+    <string name="overdue_amount">الأقساط المتأخرة</string>
+    <string name="total_expenses">المصروفات التشغيلية</string>
+    <string name="net_operating_income">صافي الدخل التشغيلي</string>
+    <string name="quick_actions">إجراءات سريعة</string>
+    <string name="action_add_property">إضافة عقار</string>
+    <string name="action_new_lease">تحرير عقد جديد</string>
+    <string name="action_record_payment">سند قبض / دفعة</string>
+    <string name="syncing_dashboard">جارٍ مزامنة مؤشرات لوحة التحكم…</string>
+
+    <!-- Properties & Units -->
+    <string name="properties_title">إدارة العقارات والمباني</string>
+    <string name="add_property">إضافة عقار جديد</string>
+    <string name="property_name">اسم العقار أو البرج</string>
+    <string name="property_type">نوع العقار</string>
+    <string name="property_address">العنوان التفصيلي</string>
+    <string name="property_city">المدينة</string>
+    <string name="owner_label">المالك</string>
+    <string name="owner_name">اسم المالك</string>
+    <string name="owner_phone">هاتف المالك</string>
+    <string name="select_existing_owner">اختيار مالك مسجل</string>
+    <string name="create_new_owner">تسجيل مالك جديد</string>
+    <string name="units_count">الوحدات</string>
+    <string name="no_properties_found">لا توجد عقارات مسجلة حتى الآن.</string>
+    <string name="no_properties_hint">اضغط على زر "إضافة عقار جديد" لإدخال أول مبنى.</string>
+    <string name="back_to_properties">الرجوع لكافة العقارات</string>
+    <string name="units_title">الوحدات والشقق</string>
+    <string name="add_unit">إضافة وحدة</string>
+    <string name="unit_number">رقم الوحدة / الشقة</string>
+    <string name="unit_type">نوع الوحدة</string>
+    <string name="floor_number">الطابق</string>
+    <string name="bedrooms">غرف النوم</string>
+    <string name="bathrooms">دورات المياه</string>
+    <string name="area_sqm">المساحة (م²)</string>
+    <string name="default_rent">قيمة الإيجار الافتراضي</string>
+    <string name="no_units_found">لا توجد وحدات مضافة لهذا العقار حتى الآن.</string>
+    <string name="no_units_hint">اضغط على زر "إضافة وحدة" لتسجيل الشقق أو المكاتب.</string>
+    <string name="status_vacant">شاغرة</string>
+    <string name="status_occupied">مؤجرة</string>
+    <string name="status_reserved">حجز مستقبلي</string>
+    <string name="status_under_maintenance">تحت الصيانة</string>
+    <string name="status_available">متاحة</string>
+    <string name="set_maintenance">تحويل للصيانة</string>
+    <string name="set_available">تحويل لمتاحة</string>
+
+    <!-- Leases & Contracts -->
+    <string name="leases_title">إدارة عقود الإيجار والمستأجرين</string>
+    <string name="create_lease">تحرير عقد جديد</string>
+    <string name="lease_number">رقم العقد</string>
+    <string name="tenant_label">المستأجر</string>
+    <string name="tenant_name">اسم المستأجر</string>
+    <string name="tenant_phone">هاتف المستأجر</string>
+    <string name="select_existing_tenant">اختيار مستأجر مسجل</string>
+    <string name="create_new_tenant">تسجيل مستأجر جديد</string>
+    <string name="select_property">اختر المبنى</string>
+    <string name="select_unit">اختر الوحدة</string>
+    <string name="start_date">تاريخ البدء</string>
+    <string name="end_date">تاريخ الانتهاء</string>
+    <string name="contract_amount">إجمالي قيمة العقد</string>
+    <string name="security_deposit">مبلغ التأمين</string>
+    <string name="payment_frequency">دورية سداد الأقساط</string>
+    <string name="freq_monthly">شهري</string>
+    <string name="freq_quarterly">ربع سنوي (كل 3 أشهر)</string>
+    <string name="freq_yearly">سنوي (دفعة واحدة)</string>
+    <string name="installments_schedule">جدول استحقاق الأقساط</string>
+    <string name="status_paid">مسدد</string>
+    <string name="status_unpaid">غير مسدد</string>
+    <string name="status_partially_paid">سداد جزئي</string>
+    <string name="no_leases_found">لا توجد عقود إيجار مسجلة حتى الآن.</string>
+    <string name="no_leases_hint">اضغط على "تحرير عقد جديد" لإنشاء أول عقد وتوليد أقساطه.</string>
+    <string name="back_to_leases">الرجوع لكافة العقود</string>
+    <string name="terminate_lease">إنهاء العقد</string>
+    <string name="terminate_lease_confirm_title">تأكيد إنهاء العقد</string>
+    <string name="terminate_lease_confirm_body">هل أنت متأكد من إنهاء هذا العقد؟ ستُحوَّل الوحدة إلى "متاحة" تلقائياً. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="terminate_lease_confirm_btn">نعم، أنهِ العقد</string>
+
+    <!-- Finance & Receipts -->
+    <string name="finance_title">الإدارة المالية والسندات</string>
+    <string name="tab_receipts">سندات القبض</string>
+    <string name="tab_expenses">المصروفات التشغيلية</string>
+    <string name="record_payment_btn">سند قبض جديد</string>
+    <string name="record_expense_btn">تسجيل مصروف</string>
+    <string name="receipt_number">رقم السند</string>
+    <string name="payment_method">طريقة الدفع</string>
+    <string name="method_cash">نقدي (كاش)</string>
+    <string name="method_bank">تحويل بنكي</string>
+    <string name="method_cheque">شيك مصرفي</string>
+    <string name="expense_category">بند المصروف</string>
+    <string name="cat_maintenance">صيانة دورية أو طارئة</string>
+    <string name="cat_utilities">فواتير وخدمات (كهرباء/ماء)</string>
+    <string name="cat_taxes">رسوم وضرائب حكومية</string>
+    <string name="cat_management">أتعاب إدارة وتسويق</string>
+    <string name="cat_other">مصاريف أخرى</string>
+    <string name="no_payments_found">لا توجد سندات قبض مسجلة حتى الآن.</string>
+    <string name="no_expenses_found">لا توجد مصروفات مسجلة حتى الآن.</string>
+
+    <!-- Maintenance -->
+    <string name="maintenance_title">طلبات الصيانة</string>
+    <string name="add_maintenance_request">إضافة طلب</string>
+    <string name="maintenance_status_open">مفتوح</string>
+    <string name="maintenance_status_in_progress">قيد التنفيذ</string>
+    <string name="maintenance_status_resolved">تم الحل</string>
+    <string name="maintenance_status_closed">مغلق</string>
+    <string name="maintenance_priority_low">منخفضة</string>
+    <string name="maintenance_priority_medium">متوسطة</string>
+    <string name="maintenance_priority_high">عالية</string>
+    <string name="maintenance_priority_urgent">عاجلة</string>
+    <string name="mark_in_progress">تعيين: قيد التنفيذ</string>
+    <string name="mark_resolved">تعيين: تم الحل</string>
+    <string name="no_maintenance_requests">لا توجد طلبات صيانة حالياً.</string>
+    <string name="request_title_label">عنوان الطلب</string>
+    <string name="problem_description">وصف المشكلة</string>
+    <string name="priority_label">الأولوية</string>
+
+    <!-- Auth Errors -->
+    <string name="err_no_auth_user">لا يوجد مستخدم مصادق عليه</string>
+    <string name="err_profile_not_found">الملف الشخصي غير موجود</string>
+    <string name="err_fetch_profile_failed">فشل في جلب الملف الشخصي</string>
+    <string name="err_update_profile_failed">فشل في تحديث الملف الشخصي</string>
+    <string name="err_load_orgs_failed">فشل في تحميل المؤسسات</string>
+    <string name="err_signout_failed">فشل تسجيل الخروج</string>
+
+    <!-- Enums -->
+    <string name="prop_type_building">بناء سكني / تجاري</string>
+    <string name="prop_type_villa">فيلا مستقلة</string>
+    <string name="prop_type_compound">مجمع سكني (كمبوند)</string>
+    <string name="prop_type_commercial_tower">برج تجاري</string>
+    <string name="prop_type_warehouse">مستودع / هنجر</string>
+    <string name="unit_type_residential">سكني</string>
+    <string name="unit_type_commercial">تجاري / إداري</string>
+
+    <!-- General Errors -->
+    <string name="err_network">خطأ في الشبكة. تحقق من اتصالك وحاول مرة أخرى.</string>
+    <string name="err_generic">حدث خطأ ما. يرجى المحاولة مرة أخرى.</string>
+</resources>

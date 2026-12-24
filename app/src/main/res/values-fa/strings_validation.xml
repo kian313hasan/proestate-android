@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Validation -->
+    <string name="val_rent_required">مبلغ اجاره الزامی است.</string>
+    <string name="val_rent_positive">مبلغ اجاره باید بزرگ‌تر از صفر باشد.</string>
+    <string name="val_rent_max">مبلغ اجاره از حد مجاز بیشتر است.</string>
+    <string name="val_deposit_required">مبلغ ودیعه الزامی است.</string>
+    <string name="val_deposit_negative">مبلغ ودیعه نمی‌تواند منفی باشد.</string>
+    <string name="val_deposit_too_high">مبلغ ودیعه نسبت به اجاره بسیار زیاد است.</string>
+    <string name="val_start_required">تاریخ شروع قرارداد الزامی است.</string>
+    <string name="val_end_required">تاریخ پایان قرارداد الزامی است.</string>
+    <string name="val_end_after_start">تاریخ پایان قرارداد باید بعد از تاریخ شروع باشد.</string>
+    <string name="val_lease_max_years_fmt">مدت قرارداد از حداکثر مجاز (%1$d سال) بیشتر است.</string>
+    <string name="val_lease_min_days_fmt">مدت قرارداد از حداقل مجاز (%1$d روز) کمتر است.</string>
+    <string name="val_payment_required">مبلغ پرداخت الزامی است.</string>
+    <string name="val_payment_positive">مبلغ پرداخت باید بزرگ‌تر از صفر باشد.</string>
+    <string name="val_payment_too_large">مبلغ پرداخت بسیار بیشتر از مبلغ مورد انتظار است.</string>
+    <string name="val_payment_date_required">تاریخ پرداخت الزامی است.</string>
+    <string name="val_payment_date_future">تاریخ پرداخت نمی‌تواند در آینده باشد.</string>
+    <string name="val_expense_required">مبلغ هزینه الزامی است.</string>
+    <string name="val_expense_positive">مبلغ هزینه باید بزرگ‌تر از صفر باشد.</string>
+    <string name="val_expense_max">مبلغ هزینه از حد مجاز بیشتر است.</string>
+    <string name="val_expense_desc_required">شرح هزینه الزامی است.</string>
+    <string name="val_expense_desc_too_long">شرح هزینه خیلی طولانی است (حداکثر 500 نویسه).</string>
+    <string name="val_field_required_fmt">%1$s الزامی است.</string>
+    <string name="val_min_length_fmt">%1$s باید حداقل %2$d نویسه داشته باشد.</string>
+    <string name="val_email_invalid">ایمیل نامعتبر است.</string>
+    <string name="val_phone_invalid">شماره تلفن نامعتبر است.</string>
+    <string name="val_number_format_invalid">یک عدد معتبر با قالب معمولی وارد کنید (نماد علمی مجاز نیست).</string>
+    <string name="val_decimal_places_max">حداکثر 2 رقم اعشار وارد کنید.</string>
+    <string name="val_amount_non_negative">مبلغ معتبری برابر با صفر یا بیشتر وارد کنید.</string>
+    <string name="val_amount_out_of_range">مبلغ از حداکثر مقدار مجاز (9,999,999,999.99) بیشتر است.</string>
+    <string name="val_area_invalid">مساحت معتبر و غیرمنفی وارد کنید.</string>
+    <string name="val_area_out_of_range">مساحت از حداکثر مقدار مجاز (999,999.99 متر مربع) بیشتر است.</string>
+
+    <!-- Backend / operation messages (unique to validation) -->
+    <string name="msg_lease_terminated_cancelled_fmt">قرارداد فسخ شد و %1$s قسط آینده لغو شد.</string>
+    <string name="msg_lease_terminated_partial_fmt">قرارداد فسخ شد، اما %1$s قسط آینده لغو نشد زیرا نقش شما اجازه ویرایش اقساط را ندارد. از مدیر سازمان یا حسابدار بخواهید آن‌ها را لغو کند.</string>
+</resources>

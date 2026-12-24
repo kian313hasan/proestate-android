@@ -1,0 +1,202 @@
+<resources>
+    <!-- App & General -->
+    <string name="app_name">ProEstate</string>
+    <string name="app_tagline">Smart Real Estate Management System</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="logout">Sign Out</string>
+    <string name="save">Save</string>
+    <string name="email_placeholder">name@company.com</string>
+    <string name="currency_code_placeholder">USD, SAR, EUR</string>
+
+    <!-- Language Names (for display in language selector) -->
+    <string name="language_arabic_display">Arabic</string>
+    <string name="language_persian_display">Persian</string>
+    <string name="language_english_display">English</string>
+    <string name="language_arabic_native">العربية</string>
+    <string name="language_persian_native">فارسی</string>
+    <string name="language_english_native">English</string>
+
+    <!-- Auth & Login -->
+    <string name="login_title">Sign In</string>
+    <string name="register_title">Create New Account</string>
+    <string name="login_email_hint">Email Address</string>
+    <string name="login_password_hint">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_hint">e.g. Alex Morgan</string>
+    <string name="login_button">Sign In</string>
+    <string name="register_button">Create Account</string>
+    <string name="toggle_to_register">Don\'t have an account? Sign up</string>
+    <string name="toggle_to_login">Already have an account? Sign in</string>
+    <string name="show_password">Show</string>
+    <string name="hide_password">Hide</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_desc">Enter your email address to receive a password reset link.</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="reset_link_sent">Password reset email has been sent successfully!</string>
+
+    <!-- Organization Setup -->
+    <string name="organization_select">Select Organization</string>
+    <string name="organization_create">Create Organization</string>
+    <string name="org_select_subtitle">Select a real estate organization to access its records</string>
+    <string name="no_org_found">No organizations registered under your account yet.</string>
+    <string name="create_first_org_hint">Create your first organization to activate the system.</string>
+    <string name="enter_org">Enter</string>
+    <string name="role_label">Role</string>
+    <string name="currency_label">Currency</string>
+    <string name="create_org_dialog_title">Create New Organization</string>
+    <string name="org_name_label">Organization or Office Name</string>
+    <string name="org_name_hint">e.g. Elite Real Estate</string>
+    <string name="default_currency_label">Default Currency (3 letters)</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_properties">Properties</string>
+    <string name="nav_leases">Leases</string>
+    <string name="nav_finance">Finance</string>
+
+    <!-- Dashboard -->
+    <string name="occupancy_rate">Occupancy Rate</string>
+    <string name="total_properties">Total Properties</string>
+    <string name="total_units">Total Units</string>
+    <string name="occupied_units">Occupied</string>
+    <string name="vacant_units">Vacant</string>
+    <string name="financial_overview">Financial Overview</string>
+    <string name="collected_revenue">Collected Revenue</string>
+    <string name="overdue_amount">Overdue Amount</string>
+    <string name="total_expenses">Total Expenses</string>
+    <string name="net_operating_income">Net Income (NOI)</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_add_property">Add Property</string>
+    <string name="action_new_lease">New Lease</string>
+    <string name="action_record_payment">Record Payment</string>
+    <string name="syncing_dashboard">Syncing dashboard metrics…</string>
+
+    <!-- Properties & Units -->
+    <string name="properties_title">Properties</string>
+    <string name="add_property">Add Property</string>
+    <string name="property_name">Property Name</string>
+    <string name="property_type">Property Type</string>
+    <string name="property_address">Address</string>
+    <string name="property_city">City</string>
+    <string name="owner_label">Owner</string>
+    <string name="owner_name">Owner Name</string>
+    <string name="owner_phone">Owner Phone</string>
+    <string name="select_existing_owner">Existing Owner</string>
+    <string name="create_new_owner">New Owner</string>
+    <string name="units_count">Units</string>
+    <string name="no_properties_found">No properties registered yet.</string>
+    <string name="no_properties_hint">Click "Add Property" to add your first building.</string>
+    <string name="back_to_properties">All Properties</string>
+    <string name="units_title">Property Units</string>
+    <string name="add_unit">Add Unit</string>
+    <string name="unit_number">Unit Number</string>
+    <string name="unit_type">Unit Type</string>
+    <string name="floor_number">Floor</string>
+    <string name="bedrooms">Bedrooms</string>
+    <string name="bathrooms">Bathrooms</string>
+    <string name="area_sqm">Area (m²)</string>
+    <string name="default_rent">Default Rent</string>
+    <string name="no_units_found">No units registered for this property yet.</string>
+    <string name="no_units_hint">Click "Add Unit" to register apartments or offices.</string>
+    <string name="status_vacant">Vacant</string>
+    <string name="status_occupied">Occupied</string>
+    <string name="status_reserved">Reserved</string>
+    <string name="status_under_maintenance">Maintenance</string>
+    <string name="status_available">Available</string>
+    <string name="set_maintenance">Set Under Maintenance</string>
+    <string name="set_available">Set Available</string>
+
+    <!-- Leases & Contracts -->
+    <string name="leases_title">Leases &amp; Contracts</string>
+    <string name="create_lease">New Lease</string>
+    <string name="lease_number">Lease Number</string>
+    <string name="tenant_label">Tenant</string>
+    <string name="tenant_name">Tenant Name</string>
+    <string name="tenant_phone">Tenant Phone</string>
+    <string name="select_existing_tenant">Existing Tenant</string>
+    <string name="create_new_tenant">New Tenant</string>
+    <string name="select_property">Select Property</string>
+    <string name="select_unit">Select Unit</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="contract_amount">Total Contract Amount</string>
+    <string name="security_deposit">Security Deposit</string>
+    <string name="payment_frequency">Payment Frequency</string>
+    <string name="freq_monthly">Monthly</string>
+    <string name="freq_quarterly">Quarterly</string>
+    <string name="freq_yearly">Yearly</string>
+    <string name="installments_schedule">Installments Schedule</string>
+    <string name="status_paid">Paid</string>
+    <string name="status_unpaid">Unpaid</string>
+    <string name="status_partially_paid">Partial</string>
+    <string name="no_leases_found">No active leases yet.</string>
+    <string name="no_leases_hint">Click "New Lease" to create your first rental contract.</string>
+    <string name="back_to_leases">All Leases</string>
+    <string name="terminate_lease">Terminate Lease</string>
+    <string name="terminate_lease_confirm_title">Confirm Lease Termination</string>
+    <string name="terminate_lease_confirm_body">Are you sure you want to terminate this lease? The unit will be marked as available. This action cannot be undone.</string>
+    <string name="terminate_lease_confirm_btn">Yes, Terminate</string>
+
+    <!-- Finance & Receipts -->
+    <string name="finance_title">Financial Management</string>
+    <string name="tab_receipts">Payment Receipts</string>
+    <string name="tab_expenses">Expenses</string>
+    <string name="record_payment_btn">Record Receipt</string>
+    <string name="record_expense_btn">Add Expense</string>
+    <string name="receipt_number">Receipt #</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="method_cash">Cash</string>
+    <string name="method_bank">Bank Transfer</string>
+    <string name="method_cheque">Cheque</string>
+    <string name="expense_category">Expense Category</string>
+    <string name="cat_maintenance">Maintenance</string>
+    <string name="cat_utilities">Utilities</string>
+    <string name="cat_taxes">Taxes</string>
+    <string name="cat_management">Management</string>
+    <string name="cat_other">Other</string>
+    <string name="no_payments_found">No payment receipts recorded yet.</string>
+    <string name="no_expenses_found">No expenses recorded yet.</string>
+
+    <!-- Maintenance -->
+    <string name="maintenance_title">Maintenance Requests</string>
+    <string name="add_maintenance_request">Add Request</string>
+    <string name="maintenance_status_open">Open</string>
+    <string name="maintenance_status_in_progress">In Progress</string>
+    <string name="maintenance_status_resolved">Resolved</string>
+    <string name="maintenance_status_closed">Closed</string>
+    <string name="maintenance_priority_low">Low</string>
+    <string name="maintenance_priority_medium">Medium</string>
+    <string name="maintenance_priority_high">High</string>
+    <string name="maintenance_priority_urgent">Urgent</string>
+    <string name="mark_in_progress">Mark In Progress</string>
+    <string name="mark_resolved">Mark Resolved</string>
+    <string name="no_maintenance_requests">No maintenance requests at this time.</string>
+    <string name="request_title_label">Request Title</string>
+    <string name="problem_description">Problem Description</string>
+    <string name="priority_label">Priority</string>
+
+    <!-- Auth Errors -->
+    <string name="err_no_auth_user">No authenticated user</string>
+    <string name="err_profile_not_found">Profile not found</string>
+    <string name="err_fetch_profile_failed">Failed to fetch profile</string>
+    <string name="err_update_profile_failed">Failed to update profile</string>
+    <string name="err_load_orgs_failed">Failed to load organizations</string>
+    <string name="err_signout_failed">Sign-out failed</string>
+
+    <!-- Enums -->
+    <string name="prop_type_building">Building</string>
+    <string name="prop_type_villa">Villa</string>
+    <string name="prop_type_compound">Compound</string>
+    <string name="prop_type_commercial_tower">Commercial Tower</string>
+    <string name="prop_type_warehouse">Warehouse</string>
+    <string name="unit_type_residential">Residential</string>
+    <string name="unit_type_commercial">Commercial</string>
+
+    <!-- General Errors -->
+    <string name="err_network">Network error. Please check your connection and try again.</string>
+    <string name="err_generic">Something went wrong. Please try again.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Validation -->
+    <string name="val_rent_required">قيمة الإيجار مطلوبة.</string>
+    <string name="val_rent_positive">قيمة الإيجار يجب أن تكون أكبر من صفر.</string>
+    <string name="val_rent_max">قيمة الإيجار تتجاوز الحد المسموح به.</string>
+    <string name="val_deposit_required">مبلغ التأمين مطلوب.</string>
+    <string name="val_deposit_negative">مبلغ التأمين لا يمكن أن يكون سالباً.</string>
+    <string name="val_deposit_too_high">مبلغ التأمين مرتفع جداً مقارنة بقيمة الإيجار.</string>
+    <string name="val_start_required">تاريخ بدء العقد مطلوب.</string>
+    <string name="val_end_required">تاريخ نهاية العقد مطلوب.</string>
+    <string name="val_end_after_start">تاريخ نهاية العقد يجب أن يكون بعد تاريخ البدء.</string>
+    <string name="val_lease_max_years_fmt">مدة العقد تتجاوز الحد الأقصى (%1$d سنة).</string>
+    <string name="val_lease_min_days_fmt">مدة العقد أقل من الحد الأدنى (%1$d أيام).</string>
+    <string name="val_payment_required">مبلغ الدفعة مطلوب.</string>
+    <string name="val_payment_positive">مبلغ الدفعة يجب أن يكون أكبر من صفر.</string>
+    <string name="val_payment_too_large">مبلغ الدفعة أكبر بكثير من المبلغ المتوقع.</string>
+    <string name="val_payment_date_required">تاريخ الدفع مطلوب.</string>
+    <string name="val_payment_date_future">تاريخ الدفع لا يمكن أن يكون في المستقبل.</string>
+    <string name="val_expense_required">مبلغ المصروف مطلوب.</string>
+    <string name="val_expense_positive">مبلغ المصروف يجب أن يكون أكبر من صفر.</string>
+    <string name="val_expense_max">مبلغ المصروف يتجاوز الحد المسموح به.</string>
+    <string name="val_expense_desc_required">وصف المصروف مطلوب.</string>
+    <string name="val_expense_desc_too_long">وصف المصروف طويل جداً (الحد الأقصى 500 حرف).</string>
+    <string name="val_field_required_fmt">حقل %1$s مطلوب.</string>
+    <string name="val_min_length_fmt">%1$s يجب أن يحتوي على %2$d أحرف على الأقل.</string>
+    <string name="val_email_invalid">البريد الإلكتروني غير صحيح.</string>
+    <string name="val_phone_invalid">رقم الهاتف غير صحيح.</string>
+    <string name="val_number_format_invalid">أدخل رقماً صالحاً بصيغة عادية (الصيغة العلمية غير مسموح بها).</string>
+    <string name="val_decimal_places_max">أدخل رقمين عشريين كحد أقصى.</string>
+    <string name="val_amount_non_negative">أدخل مبلغاً صالحاً يساوي صفراً أو أكثر.</string>
+    <string name="val_amount_out_of_range">المبلغ يتجاوز الحد الأقصى المسموح به (9,999,999,999.99).</string>
+    <string name="val_area_invalid">أدخل مساحة صالحة غير سالبة.</string>
+    <string name="val_area_out_of_range">المساحة تتجاوز الحد الأقصى المسموح به (999,999.99 م²).</string>
+
+    <!-- Backend / operation messages (unique to validation) -->
+    <string name="msg_lease_terminated_cancelled_fmt">تم إنهاء العقد وإلغاء %1$s قسط مستقبلي.</string>
+    <string name="msg_lease_terminated_partial_fmt">تم إنهاء العقد، لكن %1$s قسط مستقبلي لم يُلغَ لأن دورك لا يملك صلاحية تعديل الأقساط. اطلب من مدير المؤسسة أو المحاسب إلغاءها.</string>
+</resources>

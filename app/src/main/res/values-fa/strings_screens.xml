@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="msg_confirm_email">حساب ایجاد شد. لطفاً ایمیل خود را تأیید کرده و سپس وارد شوید.</string>
+
+    <string name="role_org_admin">مدیر سازمان</string>
+    <string name="role_property_manager">مدیر املاک</string>
+    <string name="role_accountant">حسابدار</string>
+    <string name="role_maintenance_staff">کارشناس تعمیرات</string>
+    <string name="role_read_only">فقط مشاهده</string>
+
+    <string name="installments_title">اقساط سررسیدشده</string>
+    <string name="tenants_title">مستأجران</string>
+    <string name="tenants_empty">مستأجری وجود ندارد</string>
+    <string name="tenants_empty_sub">برای ایجاد قرارداد، مستأجر اضافه کنید.</string>
+    <string name="owners_title">مالکان</string>
+    <string name="owners_empty">مالکی وجود ندارد</string>
+    <string name="owners_empty_sub">مالکان املاک را اضافه کنید تا به املاک متصل شوند.</string>
+
+    <!-- Cards -->
+    <string name="units_count_fmt">%1$s واحد</string>
+    <string name="remaining_value_fmt">مانده: %1$s</string>
+    <string name="receipt_value_fmt">رسید #%1$s</string>
+    <string name="installment_number_fmt">قسط #%1$s</string>
+
+    <!-- Audit log -->
+    <string name="audit_empty">هنوز گزارشی ثبت نشده است</string>
+    <string name="audit_empty_sub">عملیات انجام‌شده روی قراردادها، پرداخت‌ها، هزینه‌ها و تعمیرات اینجا نمایش داده می‌شود.</string>
+    <string name="audit_action_insert">افزودن</string>
+    <string name="audit_action_update">ویرایش</string>
+    <string name="audit_action_void">ابطال</string>
+    <string name="audit_action_status_change">تغییر وضعیت</string>
+    <string name="audit_by_fmt">توسط: %1$s</string>
+    <string name="table_leases">قراردادها</string>
+    <string name="table_payments">پرداخت‌ها</string>
+    <string name="table_expenses">هزینه‌ها</string>
+    <string name="table_maintenance_requests">درخواست‌های تعمیرات</string>
+
+    <!-- Financial report -->
+    <string name="report_title">گزارش مالی</string>
+    <string name="report_no_data">داده مالی در دسترس نیست</string>
+    <string name="report_section_revenue">خلاصه درآمد و هزینه‌ها</string>
+    <string name="report_section_properties">خلاصه املاک و واحدها</string>
+</resources>

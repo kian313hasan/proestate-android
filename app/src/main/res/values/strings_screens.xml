@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="msg_confirm_email">Account created. Please confirm your email address, then sign in.</string>
+
+    <string name="role_org_admin">Organization Admin</string>
+    <string name="role_property_manager">Property Manager</string>
+    <string name="role_accountant">Accountant</string>
+    <string name="role_maintenance_staff">Maintenance Staff</string>
+    <string name="role_read_only">Read Only</string>
+
+    <string name="installments_title">Due Installments</string>
+    <string name="tenants_title">Tenants</string>
+    <string name="tenants_empty">No tenants</string>
+    <string name="tenants_empty_sub">Add tenants to be able to create leases.</string>
+    <string name="owners_title">Owners</string>
+    <string name="owners_empty">No owners</string>
+    <string name="owners_empty_sub">Add property owners to link them to properties.</string>
+
+    <!-- Cards -->
+    <string name="units_count_fmt">%1$s units</string>
+    <string name="remaining_value_fmt">Remaining: %1$s</string>
+    <string name="receipt_value_fmt">Receipt #%1$s</string>
+    <string name="installment_number_fmt">Installment #%1$s</string>
+
+    <!-- Audit log -->
+    <string name="audit_empty">No log entries yet</string>
+    <string name="audit_empty_sub">Operations on leases, payments, expenses and maintenance will appear here.</string>
+    <string name="audit_action_insert">Created</string>
+    <string name="audit_action_update">Updated</string>
+    <string name="audit_action_void">Voided</string>
+    <string name="audit_action_status_change">Status changed</string>
+    <string name="audit_by_fmt">By: %1$s</string>
+    <string name="table_leases">Leases</string>
+    <string name="table_payments">Payments</string>
+    <string name="table_expenses">Expenses</string>
+    <string name="table_maintenance_requests">Maintenance Requests</string>
+
+    <!-- Financial report -->
+    <string name="report_title">Financial Report</string>
+    <string name="report_no_data">No financial data available</string>
+    <string name="report_section_revenue">Revenue &amp; Expenses Summary</string>
+    <string name="report_section_properties">Properties &amp; Units Summary</string>
+</resources>

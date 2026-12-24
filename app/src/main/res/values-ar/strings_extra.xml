@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="error_title">حدث خطأ</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="edit">تعديل</string>
+    <string name="save_changes">حفظ التعديلات</string>
+    <string name="filter_all">الكل</string>
+    <string name="err_permission">ليس لديك صلاحية لتنفيذ هذا الإجراء.</string>
+    <string name="err_overpayment">مبلغ الدفعة يتجاوز الرصيد المتبقي للقسط.</string>
+    <string name="err_lease_overlap">تعارض في التواريخ: هذه الوحدة مؤجرة بالفعل في جزء من هذه الفترة.</string>
+    <string name="err_duplicate">هذه القيمة موجودة مسبقاً (تكرار).</string>
+    <string name="err_invalid_amount">أدخل مبلغاً صحيحاً أكبر من صفر.</string>
+    <string name="err_not_found">العنصر المطلوب غير موجود.</string>
+    <string name="err_terminate_denied">إنهاء العقد غير مسموح لدورك الحالي.</string>
+    <string name="err_unit_maintenance">هذه الوحدة تحت الصيانة ولا يمكن تأجيرها.</string>
+    <string name="err_property_required">يجب اختيار عقار لهذا الإجراء.</string>
+    <string name="year">السنة</string>
+    <string name="month">الشهر</string>
+    <string name="day">اليوم</string>
+
+    <!-- Month Names (for date picker) -->
+    <string name="month_jan">يناير</string>
+    <string name="month_feb">فبراير</string>
+    <string name="month_mar">مارس</string>
+    <string name="month_apr">أبريل</string>
+    <string name="month_may">مايو</string>
+    <string name="month_jun">يونيو</string>
+    <string name="month_jul">يوليو</string>
+    <string name="month_aug">أغسطس</string>
+    <string name="month_sep">سبتمبر</string>
+    <string name="month_oct">أكتوبر</string>
+    <string name="month_nov">نوفمبر</string>
+    <string name="month_dec">ديسمبر</string>
+
+    <!-- Properties -->
+    <string name="properties_count_fmt">%1$s عقار مسجّل</string>
+    <string name="unit_label_fmt">وحدة %1$s</string>
+    <string name="edit_property_title">تعديل العقار</string>
+    <string name="edit_unit_title_fmt">تعديل وحدة %1$s</string>
+    <string name="rooms_label">الغرف</string>
+    <string name="rooms_value_fmt">%1$s نوم | %2$s حمام</string>
+    <string name="area_label">المساحة</string>
+    <string name="area_value_fmt">%1$s م²</string>
+    <string name="maintenance_blocked_occupied">لا يمكن تحويل وحدة لها عقد نشط أو قادم إلى الصيانة. أنهِ العقد أولاً.</string>
+    <string name="maintenance_unavailable_hint">وحدة مؤجرة</string>
+    <string name="err_owner_required">يرجى اختيار مالك أو إدخال بيانات مالك جديد.</string>
+    <string name="msg_property_created">تم إنشاء العقار بنجاح!</string>
+    <string name="msg_property_updated">تم تحديث العقار بنجاح.</string>
+    <string name="msg_unit_created">تمت إضافة الوحدة بنجاح!</string>
+    <string name="msg_unit_updated">تم تحديث الوحدة بنجاح.</string>
+    <string name="err_property_load">خطأ في تحميل بيانات العقارات.</string>
+
+    <!-- Leases -->
+    <string name="lease_active">نشط</string>
+    <string name="lease_terminated">مُنهى</string>
+    <string name="lease_expired">منتهي المدة</string>
+    <string name="lease_draft">مسودة</string>
+    <string name="lease_cancelled">ملغى</string>
+    <string name="status_overdue">متأخر</string>
+    <string name="status_cancelled">ملغى</string>
+    <string name="lease_location_fmt">%1$s - وحدة %2$s</string>
+    <string name="lease_period_fmt">الفترة: %1$s - %2$s</string>
+    <string name="lease_total_fmt">إجمالي العقد: %1$s (التأمين: %2$s)</string>
+    <string name="view_installments">عرض الأقساط</string>
+    <string name="no_units_available">لا توجد وحدات متاحة</string>
+    <string name="err_tenant_required">يرجى اختيار مستأجر أو إدخال بيانات مستأجر جديد.</string>
+    <string name="msg_lease_created">تم إنشاء العقد وتوليد الأقساط بنجاح!</string>
+    <string name="msg_lease_terminated">تم إنهاء العقد بنجاح.</string>
+    <string name="err_leases_load">خطأ في تحميل بيانات العقود.</string>
+    <string name="err_end_after_start">تاريخ الانتهاء يجب أن يكون بعد تاريخ البدء.</string>
+    <string name="err_invalid_dates_numbers">تحقق من التواريخ والأرقام. قالب التاريخ: 2026/01/01</string>
+    <string name="installment_due_fmt">الاستحقاق: %1$s</string>
+
+    <!-- Installments (Global) -->
+    <string name="global_installments_title">الأقساط</string>
+    <string name="global_installments_empty">لا توجد أقساط</string>
+    <string name="global_installments_empty_sub">كل الأقساط مسددة أو لا توجد عقود</string>
+    <string name="global_installments_summary_title">ملخص الأقساط</string>
+    <string name="global_total_due">إجمالي المستحق</string>
+    <string name="global_total_paid">إجمالي المسدد</string>
+    <string name="global_total_remaining">إجمالي المتبقي</string>
+    <string name="global_overdue_count">متأخر</string>
+    <string name="global_paid_count">مسدد</string>
+    <string name="global_clear_filters">مسح الفلاتر</string>
+
+    <!-- Finance -->
+    <string name="tenant_value_fmt">المستأجر: %1$s</string>
+    <string name="step_property">1. اختر المبنى / العقار</string>
+    <string name="step_lease">2. اختر العقد / الوحدة</string>
+    <string name="step_installment">3. اختر القسط المستحق</string>
+    <string name="no_leases_for_property">لا توجد عقود مسجلة لهذا العقار.</string>
+    <string name="all_installments_paid">جميع أقساط هذا العقد مسددة بالكامل!</string>
+    <string name="select_lease_hint">اختر العقد</string>
+    <string name="amount_collected_fmt">المبلغ المحصل (%1$s)</string>
+    <string name="installment_option_fmt">قسط #%1$s | المتبقي: %2$s | الاستحقاق: %3$s</string>
+    <string name="lease_option_fmt">وحدة %1$s - المستأجر: %2$s (عقد %3$s)</string>
+    <string name="msg_payment_recorded">تم إصدار سند القبض وتحديث القسط بنجاح!</string>
+    <string name="msg_payment_voided">تم إلغاء الدفع بنجاح!</string>
+    <string name="msg_expense_recorded">تم تسجيل المصروف بنجاح!</string>
+    <string name="err_finance_load">خطأ في تحميل السجلات المالية.</string>
+    <string name="expense_property_label">1. العقار المرتبط بالمصروف</string>
+    <string name="expense_unit_label">2. الوحدة (اختياري)</string>
+    <string name="whole_building">كامل المبنى (مصروف مشترك)</string>
+    <string name="expense_amount_fmt">قيمة المصروف (%1$s)</string>
+    <string name="expense_desc_hint">مثال: صيانة مصعد / فاتورة كهرباء</string>
+    <string name="property_unit_fmt">%1$s (وحدة %2$s)</string>
+    <string name="no_properties_for_expense">أضف عقاراً أولاً قبل تسجيل المصروفات.</string>
+    <string name="payment_date">تاريخ الدفع</string>
+
+    <!-- Maintenance -->
+    <string name="date_value_fmt">التاريخ: %1$s</string>
+    <string name="err_maint_load">خطأ في تحميل طلبات الصيانة.</string>
+    <string name="err_maint_create">فشل إنشاء الطلب.</string>
+    <string name="err_maint_update">فشل تحديث حالة الطلب.</string>
+    <string name="maint_unit_required">يرجى اختيار وحدة.</string>
+    <string name="maint_request_for_unit_fmt">طلب صيانة لـ %1$s (وحدة %2$s)</string>
+    <string name="create_request">إنشاء الطلب</string>
+    <string name="skip">تخطي</string>
+
+    <!-- Finance - Void Payment -->
+    <string name="void_payment_title">إلغاء الدفع</string>
+    <string name="void_payment_msg">هل أنت متأكد من إلغاء هذا الدفع؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="void_reason_label">سبب الإلغاء</string>
+    <string name="void_reason_required">يرجى إدخال سبب إلغاء الدفع.</string>
+    <string name="status_voided">ملغى</string>
+    <string name="lease_number_fmt">عقد #%1$s</string>
+    <string name="void_reason_fmt">سبب الإلغاء: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="section_language">اللغة والعرض</string>
+    <string name="section_account">الحساب والمؤسسة</string>
+    <string name="audit_log_title">سجل التدقيق</string>
+    <string name="audit_log_sub">عرض جميع العمليات المسجّلة</string>
+    <string name="switch_org_sub">العودة لشاشة اختيار المؤسسة</string>
+    <string name="logout_sub">الخروج من الحساب الحالي</string>
+    <string name="confirm_logout_msg">هل أنت متأكد أنك تريد تسجيل الخروج من التطبيق؟</string>
+    <string name="confirm_switch_title">تغيير المؤسسة</string>
+    <string name="confirm_switch_msg">هل تريد العودة إلى شاشة اختيار المؤسسة؟</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">الإشعارات</string>
+    <string name="notifications_empty">لا توجد إشعارات</string>
+    <string name="notifications_empty_sub">ستظهر هنا إشعارات الأقساط المستحقة والتنبيهات المهمة.</string>
+    <string name="err_notifications_load">خطأ في تحميل الإشعارات.</string>
+
+    <!-- Auth -->
+    <string name="err_enter_credentials">يرجى إدخال البريد الإلكتروني وكلمة المرور.</string>
+    <string name="err_fill_all_fields">يرجى ملء جميع الحقول المطلوبة.</string>
+    <string name="err_enter_email">يرجى كتابة البريد الإلكتروني.</string>
+    <string name="msg_account_created">تم إنشاء الحساب بنجاح!</string>
+    <string name="err_org_name">يرجى كتابة اسم المؤسسة.</string>
+    <string name="msg_org_created">تم إنشاء المؤسسة بنجاح!</string>
+    <string name="msg_owner_updated">تم تحديث المالك بنجاح!</string>
+    <string name="msg_owner_created">تم إنشاء المالك بنجاح!</string>
+    <string name="add_owner">إضافة مالك</string>
+    <string name="msg_tenant_created">تم إنشاء المستأجر بنجاح!</string>
+    <string name="msg_tenant_updated">تم تحديث المستأجر بنجاح!</string>
+    <string name="add_tenant">إضافة مستأجر</string>
+    <string name="msg_maint_request_created">تم إنشاء طلب الصيانة بنجاح!</string>
+    <string name="msg_maint_requests_resolved">تم حل طلبات الصيانة بنجاح!</string>
+    <string name="select_date">اختيار التاريخ</string>
+    <string name="err_duplicate_unit_number">توجد وحدة بهذا الرقم بالفعل في هذا العقار.</string>
+    <string name="err_duplicate_lease_number">يوجد عقد بهذا الرقم بالفعل في هذه المؤسسة.</string>
+    <string name="national_id">الرقم القومي</string>
+    <string name="edit_tenant_title_fmt">تعديل المستأجر: %1$s</string>
+    <string name="edit_owner_title_fmt">تعديل المالك: %1$s</string>
+
+    <!-- Repository Error Messages -->
+    <string name="err_registration_failed">فشل التسجيل</string>
+    <string name="err_send_reset_email_failed">فشل إرسال بريد إعادة التعيين</string>
+    <string name="err_create_org_failed">فشل إنشاء المؤسسة</string>
+    <string name="err_load_dashboard_failed">فشل تحميل ملخص لوحة التحكم</string>
+    <string name="err_load_payments_failed">فشل تحميل المدفوعات</string>
+    <string name="err_load_expenses_failed">فشل تحميل المصروفات</string>
+    <string name="err_load_installments_failed">فشل تحميل الأقساط</string>
+    <string name="err_load_units_failed">فشل تحميل الوحدات</string>
+    <string name="err_record_payment_failed">فشل تسجيل الدفع</string>
+    <string name="err_record_expense_failed">فشل تسجيل المصروف</string>
+    <string name="err_void_payment_failed">فشل إلغاء الدفع</string>
+    <string name="err_load_leases_failed">فشل تحميل العقود</string>
+    <string name="err_load_tenants_failed">فشل تحميل المستأجرين</string>
+    <string name="err_create_tenant_failed">فشل إنشاء مستأجر</string>
+    <string name="err_create_lease_failed">فشل إنشاء العقد</string>
+    <string name="err_update_tenant_failed">فشل تحديث المستأجر</string>
+    <string name="err_load_notifications_failed">فشل تحميل الإشعارات</string>
+    <string name="err_mark_notification_read_failed">فشل تحديد الإشعار كمقروء</string>
+    <string name="err_load_maintenance_failed">فشل تحميل طلبات الصيانة</string>
+    <string name="err_create_maintenance_failed">فشل إنشاء طلب الصيانة</string>
+    <string name="err_update_maintenance_failed">فشل تحديث حالة الصيانة</string>
+    <string name="err_load_properties_failed">فشل تحميل العقارات</string>
+    <string name="err_load_owners_failed">فشل تحميل الملاك</string>
+    <string name="err_create_owner_failed">فشل إنشاء المالك</string>
+    <string name="err_create_property_failed">فشل إنشاء العقار</string>
+    <string name="err_create_unit_failed">فشل إنشاء الوحدة</string>
+    <string name="err_update_property_failed">فشل تحديث العقار</string>
+    <string name="err_update_unit_failed">فشل تحديث الوحدة</string>
+    <string name="err_update_unit_status_failed">فشل تحديث حالة الوحدة</string>
+    <string name="err_update_owner_failed">فشل تحديث المالك</string>
+
+    <!-- More Menu Strings -->
+    <string name="more_title">المزيد</string>
+    <string name="section_people_properties">الأشخاص والعقارات</string>
+    <string name="section_operations">العمليات</string>
+    <string name="section_system">النظام</string>
+    <string name="owners_sub">إدارة ملاك العقارات</string>
+    <string name="tenants_sub">إدارة المستأجرين</string>
+    <string name="maintenance_sub">متابعة وإدارة طلبات صيانة الوحدات</string>
+    <string name="notifications_sub">تنبيهات استحقاق الأقساط وقرب انتهاء العقود</string>
+    <string name="installments_sub">عرض وتصفية جميع الأقساط المستحقة</string>
+    <string name="report_sub">ملخص الإيرادات والمصروفات والإشغال</string>
+    <string name="settings_sub">إعدادات التطبيق</string>
+
+    <!-- Additional UI & error messages -->
+    <string name="navigate_back">رجوع</string>
+    <string name="expense_date">تاريخ المصروف</string>
+    <string name="installments_list_fmt">الأقساط: %1$s</string>
+    <string name="notif_installment_due_title">استحقاق قسط إيجار</string>
+    <string name="notif_installment_due_body_fmt">القسط رقم %1$s (%2$s) يستحق في %3$s</string>
+    <string name="notif_lease_expiring_title">قرب انتهاء عقد إيجار</string>
+    <string name="notif_lease_expiring_body_fmt">ينتهي عقد إيجار في تاريخ %1$s</string>
+    <string name="err_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="err_email_not_confirmed">يرجى تأكيد بريدك الإلكتروني قبل تسجيل الدخول.</string>
+    <string name="err_user_already_exists">يوجد حساب مسجّل بهذا البريد الإلكتروني مسبقاً.</string>
+    <string name="err_weak_password">كلمة المرور ضعيفة جداً. استخدم 6 أحرف على الأقل.</string>
+    <string name="err_rate_limit">محاولات كثيرة جداً. يرجى الانتظار قليلاً ثم المحاولة مجدداً.</string>
+    <string name="err_invalid_payment_date">تاريخ الدفع غير صالح.</string>
+    <string name="err_already_voided">تم إلغاء هذه الدفعة مسبقاً.</string>
+    <string name="err_invalid_lease_status">هذا الإجراء غير متاح لحالة العقد الحالية.</string>
+</resources>

@@ -1,0 +1,202 @@
+<resources>
+    <!-- App & General -->
+    <string name="app_name">پرو استیت</string>
+    <string name="app_tagline">سامانه هوشمند مدیریت املاک</string>
+    <string name="confirm">تأیید</string>
+    <string name="cancel">انصراف</string>
+    <string name="logout">خروج از حساب</string>
+    <string name="save">ذخیره</string>
+    <string name="email_placeholder">name@company.com</string>
+    <string name="currency_code_placeholder">USD, SAR, EUR</string>
+
+    <!-- Language Names (for display in language selector) -->
+    <string name="language_arabic_display">عربی</string>
+    <string name="language_persian_display">فارسی</string>
+    <string name="language_english_display">انگلیسی</string>
+    <string name="language_arabic_native">العربية</string>
+    <string name="language_persian_native">فارسی</string>
+    <string name="language_english_native">English</string>
+
+    <!-- Auth & Login -->
+    <string name="login_title">ورود به سیستم</string>
+    <string name="register_title">ایجاد حساب کاربری جدید</string>
+    <string name="login_email_hint">پست الکترونیکی (ایمیل)</string>
+    <string name="login_password_hint">رمز عبور</string>
+    <string name="full_name">نام و نام خانوادگی</string>
+    <string name="full_name_hint">مثال: علی رضایی</string>
+    <string name="login_button">ورود</string>
+    <string name="register_button">ثبت نام حساب جدید</string>
+    <string name="toggle_to_register">حساب کاربری ندارید؟ ثبت نام کنید</string>
+    <string name="toggle_to_login">از قبل حساب کاربری دارید؟ وارد شوید</string>
+    <string name="show_password">نمایش</string>
+    <string name="hide_password">مخفی</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password">رمز عبور را فراموش کرده‌اید؟</string>
+    <string name="forgot_password_title">بازیابی رمز عبور</string>
+    <string name="forgot_password_desc">ایمیل خود را جهت دریافت لینک بازیابی رمز عبور وارد نمایید.</string>
+    <string name="send_reset_link">ارسال لینک بازیابی</string>
+    <string name="reset_link_sent">لینک بازیابی رمز عبور با موفقیت به ایمیل شما ارسال شد!</string>
+
+    <!-- Organization Setup -->
+    <string name="organization_select">انتخاب سازمان</string>
+    <string name="organization_create">ایجاد سازمان جدید</string>
+    <string name="org_select_subtitle">سازمان مورد نظر را برای دسترسی به پرونده‌ها انتخاب کنید</string>
+    <string name="no_org_found">هنوز هیچ سازمانی برای حساب شما ثبت نشده است.</string>
+    <string name="create_first_org_hint">برای راه‌اندازی سیستم، اولین سازمان خود را ایجاد کنید.</string>
+    <string name="enter_org">ورود</string>
+    <string name="role_label">نقش</string>
+    <string name="currency_label">واحد پول</string>
+    <string name="create_org_dialog_title">ایجاد سازمان املاک جدید</string>
+    <string name="org_name_label">نام سازمان یا بنگاه املاک</string>
+    <string name="org_name_hint">مثال: املاک نخبگان</string>
+    <string name="default_currency_label">کد واحد پول پیش‌فرض (3 حرفی)</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">داشبورد</string>
+    <string name="nav_properties">املاک</string>
+    <string name="nav_leases">قراردادها</string>
+    <string name="nav_finance">مالی</string>
+
+    <!-- Dashboard -->
+    <string name="occupancy_rate">نرخ اشغال</string>
+    <string name="total_properties">کل املاک</string>
+    <string name="total_units">کل واحدها</string>
+    <string name="occupied_units">اجاره‌شده</string>
+    <string name="vacant_units">خالی</string>
+    <string name="financial_overview">شاخص‌های مالی</string>
+    <string name="collected_revenue">درآمد وصول‌شده</string>
+    <string name="overdue_amount">اقساط معوقه</string>
+    <string name="total_expenses">هزینه‌های عملیاتی</string>
+    <string name="net_operating_income">درآمد خالص عملیاتی</string>
+    <string name="quick_actions">اقدامات سریع</string>
+    <string name="action_add_property">افزودن ملک</string>
+    <string name="action_new_lease">قرارداد جدید</string>
+    <string name="action_record_payment">ثبت پرداخت</string>
+    <string name="syncing_dashboard">در حال همگام‌سازی داشبورد…</string>
+
+    <!-- Properties & Units -->
+    <string name="properties_title">مدیریت ملک‌ها و ساختمان‌ها</string>
+    <string name="add_property">افزودن ملک جدید</string>
+    <string name="property_name">نام ملک یا برج</string>
+    <string name="property_type">نوع ملک</string>
+    <string name="property_address">نشانی کامل</string>
+    <string name="property_city">شهر</string>
+    <string name="owner_label">مالک</string>
+    <string name="owner_name">نام مالک</string>
+    <string name="owner_phone">تلفن مالک</string>
+    <string name="select_existing_owner">انتخاب مالک ثبت‌شده</string>
+    <string name="create_new_owner">ثبت مالک جدید</string>
+    <string name="units_count">واحدها</string>
+    <string name="no_properties_found">هنوز هیچ ملکی ثبت نشده است.</string>
+    <string name="no_properties_hint">برای افزودن اولین ساختمان روی "افزودن ملک جدید" ضربه بزنید.</string>
+    <string name="back_to_properties">بازگشت به همه املاک</string>
+    <string name="units_title">واحدها و آپارتمان‌ها</string>
+    <string name="add_unit">افزودن واحد</string>
+    <string name="unit_number">شماره واحد / آپارتمان</string>
+    <string name="unit_type">نوع واحد</string>
+    <string name="floor_number">طبقه</string>
+    <string name="bedrooms">اتاق خواب</string>
+    <string name="bathrooms">سرویس بهداشتی</string>
+    <string name="area_sqm">مساحت (متر مربع)</string>
+    <string name="default_rent">اجاره پیش‌فرض</string>
+    <string name="no_units_found">هنوز هیچ واحدی برای این ملک ثبت نشده است.</string>
+    <string name="no_units_hint">برای ثبت آپارتمان یا دفتر روی "افزودن واحد" ضربه بزنید.</string>
+    <string name="status_vacant">خالی</string>
+    <string name="status_occupied">اجاره‌شده</string>
+    <string name="status_reserved">رزرو آینده</string>
+    <string name="status_under_maintenance">در تعمیر</string>
+    <string name="status_available">در دسترس</string>
+    <string name="set_maintenance">تبدیل به تعمیرات</string>
+    <string name="set_available">تبدیل به در دسترس</string>
+
+    <!-- Leases & Contracts -->
+    <string name="leases_title">مدیریت قراردادهای اجاره و مستأجران</string>
+    <string name="create_lease">قرارداد جدید</string>
+    <string name="lease_number">شماره قرارداد</string>
+    <string name="tenant_label">مستأجر</string>
+    <string name="tenant_name">نام مستأجر</string>
+    <string name="tenant_phone">تلفن مستأجر</string>
+    <string name="select_existing_tenant">انتخاب مستأجر ثبت‌شده</string>
+    <string name="create_new_tenant">ثبت مستأجر جدید</string>
+    <string name="select_property">انتخاب ساختمان</string>
+    <string name="select_unit">انتخاب واحد</string>
+    <string name="start_date">تاریخ شروع</string>
+    <string name="end_date">تاریخ پایان</string>
+    <string name="contract_amount">مبلغ کل قرارداد</string>
+    <string name="security_deposit">ودیعه</string>
+    <string name="payment_frequency">دوره پرداخت اقساط</string>
+    <string name="freq_monthly">ماهانه</string>
+    <string name="freq_quarterly">فصلی (هر 3 ماه)</string>
+    <string name="freq_yearly">سالانه (یک قسط)</string>
+    <string name="installments_schedule">جدول اقساط</string>
+    <string name="status_paid">پرداخت‌شده</string>
+    <string name="status_unpaid">پرداخت‌نشده</string>
+    <string name="status_partially_paid">پرداخت جزئی</string>
+    <string name="no_leases_found">هنوز هیچ قراردادی ثبت نشده است.</string>
+    <string name="no_leases_hint">برای ایجاد اولین قرارداد روی "قرارداد جدید" ضربه بزنید.</string>
+    <string name="back_to_leases">بازگشت به همه قراردادها</string>
+    <string name="terminate_lease">فسخ قرارداد</string>
+    <string name="terminate_lease_confirm_title">تأیید فسخ قرارداد</string>
+    <string name="terminate_lease_confirm_body">آیا مطمئن هستید که می‌خواهید این قرارداد را فسخ کنید؟ واحد به‌صورت خودکار "در دسترس" خواهد شد. این عملیات قابل بازگشت نیست.</string>
+    <string name="terminate_lease_confirm_btn">بله، فسخ کن</string>
+
+    <!-- Finance & Receipts -->
+    <string name="finance_title">مدیریت مالی و اسناد</string>
+    <string name="tab_receipts">رسیدهای پرداخت</string>
+    <string name="tab_expenses">هزینه‌های عملیاتی</string>
+    <string name="record_payment_btn">رسید پرداخت جدید</string>
+    <string name="record_expense_btn">ثبت هزینه</string>
+    <string name="receipt_number">شماره رسید</string>
+    <string name="payment_method">روش پرداخت</string>
+    <string name="method_cash">نقدی</string>
+    <string name="method_bank">انتقال بانکی</string>
+    <string name="method_cheque">چک بانکی</string>
+    <string name="expense_category">بند هزینه</string>
+    <string name="cat_maintenance">تعمیرات دوره‌ای یا اضطراری</string>
+    <string name="cat_utilities">قبوض و خدمات (برق/آب)</string>
+    <string name="cat_taxes">عوارض و مالیات دولتی</string>
+    <string name="cat_management">حق‌الزحمه مدیریت و بازاریابی</string>
+    <string name="cat_other">سایر هزینه‌ها</string>
+    <string name="no_payments_found">هنوز هیچ رسیدی ثبت نشده است.</string>
+    <string name="no_expenses_found">هنوز هیچ هزینه‌ای ثبت نشده است.</string>
+
+    <!-- Maintenance -->
+    <string name="maintenance_title">درخواست‌های تعمیرات</string>
+    <string name="add_maintenance_request">افزودن درخواست</string>
+    <string name="maintenance_status_open">باز</string>
+    <string name="maintenance_status_in_progress">در حال انجام</string>
+    <string name="maintenance_status_resolved">حل‌شده</string>
+    <string name="maintenance_status_closed">بسته</string>
+    <string name="maintenance_priority_low">کم</string>
+    <string name="maintenance_priority_medium">متوسط</string>
+    <string name="maintenance_priority_high">بالا</string>
+    <string name="maintenance_priority_urgent">فوری</string>
+    <string name="mark_in_progress">تعیین: در حال انجام</string>
+    <string name="mark_resolved">تعیین: حل‌شده</string>
+    <string name="no_maintenance_requests">درخواست تعمیراتی وجود ندارد.</string>
+    <string name="request_title_label">عنوان درخواست</string>
+    <string name="problem_description">شرح مشکل</string>
+    <string name="priority_label">اولویت</string>
+
+    <!-- Auth Errors -->
+    <string name="err_no_auth_user">کاربر احراز هویت‌شده‌ای وجود ندارد</string>
+    <string name="err_profile_not_found">پروفایل یافت نشد</string>
+    <string name="err_fetch_profile_failed">دریافت پروفایل ناموفق بود</string>
+    <string name="err_update_profile_failed">به‌روزرسانی پروفایل ناموفق بود</string>
+    <string name="err_load_orgs_failed">بارگذاری سازمان‌ها ناموفق بود</string>
+    <string name="err_signout_failed">خروج از حساب ناموفق بود</string>
+
+    <!-- Enums -->
+    <string name="prop_type_building">ساختمان مسکونی / تجاری</string>
+    <string name="prop_type_villa">ویلای مستقل</string>
+    <string name="prop_type_compound">مجتمع مسکونی</string>
+    <string name="prop_type_commercial_tower">برج تجاری</string>
+    <string name="prop_type_warehouse">انبار / سوله</string>
+    <string name="unit_type_residential">مسکونی</string>
+    <string name="unit_type_commercial">تجاری / اداری</string>
+
+    <!-- General Errors -->
+    <string name="err_network">خطای شبکه. لطفاً اتصال خود را بررسی کنید و مجدداً تلاش کنید.</string>
+    <string name="err_generic">خطایی رخ داده است. لطفاً دوباره تلاش کنید.</string>
+</resources>

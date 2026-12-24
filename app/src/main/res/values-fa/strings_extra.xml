@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common -->
+    <string name="loading">در حال بارگذاری…</string>
+    <string name="error_title">خطایی رخ داد</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="edit">ویرایش</string>
+    <string name="save_changes">ذخیره تغییرات</string>
+    <string name="filter_all">همه</string>
+    <string name="err_permission">شما اجازه انجام این عملیات را ندارید.</string>
+    <string name="err_overpayment">مبلغ پرداخت از مانده قسط بیشتر است.</string>
+    <string name="err_lease_overlap">تداخل تاریخ: این واحد در بخشی از این بازه قبلاً اجاره داده شده است.</string>
+    <string name="err_duplicate">این مقدار قبلاً ثبت شده است (تکراری).</string>
+    <string name="err_invalid_amount">مبلغ معتبر و بزرگ‌تر از صفر وارد کنید.</string>
+    <string name="err_not_found">مورد درخواستی یافت نشد.</string>
+    <string name="err_terminate_denied">فسخ قرارداد برای نقش شما مجاز نیست.</string>
+    <string name="err_unit_maintenance">این واحد در دست تعمیر است و قابل اجاره نیست.</string>
+    <string name="err_property_required">برای این عملیات باید ملکی انتخاب شود.</string>
+    <string name="year">سال</string>
+    <string name="month">ماه</string>
+    <string name="day">روز</string>
+
+    <!-- Month Names (for date picker) -->
+    <string name="month_jan">ژانویه</string>
+    <string name="month_feb">فوریه</string>
+    <string name="month_mar">مارس</string>
+    <string name="month_apr">آوریل</string>
+    <string name="month_may">مه</string>
+    <string name="month_jun">ژوئن</string>
+    <string name="month_jul">ژوئیه</string>
+    <string name="month_aug">اوت</string>
+    <string name="month_sep">سپتامبر</string>
+    <string name="month_oct">اکتبر</string>
+    <string name="month_nov">نوامبر</string>
+    <string name="month_dec">دسامبر</string>
+
+    <!-- Properties -->
+    <string name="properties_count_fmt">%1$s ملک ثبت‌شده</string>
+    <string name="unit_label_fmt">واحد %1$s</string>
+    <string name="edit_property_title">ویرایش ملک</string>
+    <string name="edit_unit_title_fmt">ویرایش واحد %1$s</string>
+    <string name="rooms_label">اتاق‌ها</string>
+    <string name="rooms_value_fmt">%1$s خواب | %2$s سرویس</string>
+    <string name="area_label">مساحت</string>
+    <string name="area_value_fmt">%1$s متر مربع</string>
+    <string name="maintenance_blocked_occupied">واحدی که قرارداد فعال یا آینده دارد را نمی‌توان به تعمیرات تبدیل کرد. ابتدا قرارداد را فسخ کنید.</string>
+    <string name="maintenance_unavailable_hint">واحد اجاره‌شده</string>
+    <string name="err_owner_required">لطفاً مالک را انتخاب کنید یا مالک جدید وارد کنید.</string>
+    <string name="msg_property_created">ملک با موفقیت ایجاد شد!</string>
+    <string name="msg_property_updated">ملک با موفقیت به‌روزرسانی شد.</string>
+    <string name="msg_unit_created">واحد با موفقیت افزوده شد!</string>
+    <string name="msg_unit_updated">واحد با موفقیت به‌روزرسانی شد.</string>
+    <string name="err_property_load">خطا در بارگذاری اطلاعات املاک.</string>
+
+    <!-- Leases -->
+    <string name="lease_active">فعال</string>
+    <string name="lease_terminated">فسخ‌شده</string>
+    <string name="lease_expired">پایان‌یافته</string>
+    <string name="lease_draft">پیش‌نویس</string>
+    <string name="lease_cancelled">لغوشده</string>
+    <string name="status_overdue">معوق</string>
+    <string name="status_cancelled">لغوشده</string>
+    <string name="lease_location_fmt">%1$s - واحد %2$s</string>
+    <string name="lease_period_fmt">بازه: %1$s - %2$s</string>
+    <string name="lease_total_fmt">مبلغ کل قرارداد: %1$s (ودیعه: %2$s)</string>
+    <string name="view_installments">مشاهده اقساط</string>
+    <string name="no_units_available">واحد در دسترسی وجود ندارد</string>
+    <string name="err_tenant_required">لطفاً مستأجر را انتخاب کنید یا مستأجر جدید وارد کنید.</string>
+    <string name="msg_lease_created">قرارداد ایجاد و اقساط با موفقیت تولید شد!</string>
+    <string name="msg_lease_terminated">قرارداد با موفقیت فسخ شد.</string>
+    <string name="err_leases_load">خطا در بارگذاری اطلاعات قراردادها.</string>
+    <string name="err_end_after_start">تاریخ پایان باید بعد از تاریخ شروع باشد.</string>
+    <string name="err_invalid_dates_numbers">تاریخ‌ها و اعداد را بررسی کنید. قالب تاریخ: 2026/01/01</string>
+    <string name="installment_due_fmt">سررسید: %1$s</string>
+
+    <!-- Installments (Global) -->
+    <string name="global_installments_title">اقساط</string>
+    <string name="global_installments_empty">هیچ قسطی یافت نشد</string>
+    <string name="global_installments_empty_sub">همه اقساط پرداخت شده یا قراردادی وجود ندارد</string>
+    <string name="global_installments_summary_title">خلاصه اقساط</string>
+    <string name="global_total_due">مجموع قابل پرداخت</string>
+    <string name="global_total_paid">مجموع پرداخت‌شده</string>
+    <string name="global_total_remaining">مجموع مانده</string>
+    <string name="global_overdue_count">معوقه</string>
+    <string name="global_paid_count">پرداخت‌شده</string>
+    <string name="global_clear_filters">پاک کردن فیلترها</string>
+
+    <!-- Finance -->
+    <string name="tenant_value_fmt">مستأجر: %1$s</string>
+    <string name="step_property">1. انتخاب ساختمان / ملک</string>
+    <string name="step_lease">2. انتخاب قرارداد / واحد</string>
+    <string name="step_installment">3. انتخاب قسط سررسیدشده</string>
+    <string name="no_leases_for_property">برای این ملک قراردادی ثبت نشده است.</string>
+    <string name="all_installments_paid">همه اقساط این قرارداد کاملاً پرداخت شده است!</string>
+    <string name="select_lease_hint">انتخاب قرارداد</string>
+    <string name="amount_collected_fmt">مبلغ وصول‌شده (%1$s)</string>
+    <string name="installment_option_fmt">قسط #%1$s | مانده: %2$s | سررسید: %3$s</string>
+    <string name="lease_option_fmt">واحد %1$s - مستأجر: %2$s (قرارداد %3$s)</string>
+    <string name="msg_payment_recorded">رسید صادر و قسط با موفقیت به‌روزرسانی شد!</string>
+    <string name="msg_payment_voided">پرداخت با موفقیت باطل شد!</string>
+    <string name="msg_expense_recorded">هزینه با موفقیت ثبت شد!</string>
+    <string name="err_finance_load">خطا در بارگذاری سوابق مالی.</string>
+    <string name="expense_property_label">1. ملک مرتبط با هزینه</string>
+    <string name="expense_unit_label">2. واحد (اختیاری)</string>
+    <string name="whole_building">کل ساختمان (هزینه مشترک)</string>
+    <string name="expense_amount_fmt">مبلغ هزینه (%1$s)</string>
+    <string name="expense_desc_hint">مثال: تعمیر آسانسور / قبض برق</string>
+    <string name="property_unit_fmt">%1$s (واحد %2$s)</string>
+    <string name="no_properties_for_expense">پیش از ثبت هزینه، ابتدا یک ملک اضافه کنید.</string>
+    <string name="payment_date">تاریخ پرداخت</string>
+
+    <!-- Maintenance -->
+    <string name="date_value_fmt">تاریخ: %1$s</string>
+    <string name="err_maint_load">خطا در بارگذاری درخواست‌های تعمیرات.</string>
+    <string name="err_maint_create">ایجاد درخواست ناموفق بود.</string>
+    <string name="err_maint_update">به‌روزرسانی وضعیت درخواست ناموفق بود.</string>
+    <string name="maint_unit_required">لطفاً یک واحد انتخاب کنید.</string>
+    <string name="maint_request_for_unit_fmt">درخواست تعمیرات برای %1$s (واحد %2$s)</string>
+    <string name="create_request">ایجاد درخواست</string>
+    <string name="skip">رد کردن</string>
+
+    <!-- Finance - Void Payment -->
+    <string name="void_payment_title">باطل کردن پرداخت</string>
+    <string name="void_payment_msg">آیا از باطل کردن این پرداخت اطمینان دارید؟ این عمل قابل بازگشت نیست.</string>
+    <string name="void_reason_label">دلیل باطل کردن</string>
+    <string name="void_reason_required">لطفاً دلیل باطل کردن پرداخت را وارد کنید.</string>
+    <string name="status_voided">باطل‌شده</string>
+    <string name="lease_number_fmt">قرارداد #%1$s</string>
+    <string name="void_reason_fmt">دلیل باطل کردن: %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="section_language">زبان و نمایش</string>
+    <string name="section_account">حساب و سازمان</string>
+    <string name="audit_log_title">گزارش حسابرسی</string>
+    <string name="audit_log_sub">مشاهده همه عملیات ثبت‌شده</string>
+    <string name="switch_org_sub">بازگشت به صفحه انتخاب سازمان</string>
+    <string name="logout_sub">خروج از حساب فعلی</string>
+    <string name="confirm_logout_msg">آیا مطمئن هستید که می‌خواهید از برنامه خارج شوید؟</string>
+    <string name="confirm_switch_title">تغییر سازمان</string>
+    <string name="confirm_switch_msg">آیا می‌خواهید به صفحه انتخاب سازمان بازگردید؟</string>
+
+    <!-- Notifications -->
+    <string name="notifications_title">اعلان‌ها</string>
+    <string name="notifications_empty">اعلانی وجود ندارد</string>
+    <string name="notifications_empty_sub">اعلان‌های اقساط سررسیدشده و هشدارهای مهم اینجا نمایش داده می‌شود.</string>
+    <string name="err_notifications_load">خطا در بارگذاری اعلان‌ها.</string>
+
+    <!-- Auth -->
+    <string name="err_enter_credentials">لطفاً ایمیل و رمز عبور را وارد کنید.</string>
+    <string name="err_fill_all_fields">لطفاً همه فیلدهای الزامی را پر کنید.</string>
+    <string name="err_enter_email">لطفاً ایمیل را وارد کنید.</string>
+    <string name="msg_account_created">حساب با موفقیت ایجاد شد!</string>
+    <string name="err_org_name">لطفاً نام سازمان را وارد کنید.</string>
+    <string name="msg_org_created">سازمان با موفقیت ایجاد شد!</string>
+    <string name="msg_owner_updated">مالک با موفقیت به‌روزرسانی شد!</string>
+    <string name="msg_owner_created">مالک با موفقیت ایجاد شد!</string>
+    <string name="add_owner">افزودن مالک</string>
+    <string name="msg_tenant_created">مستأجر با موفقیت ایجاد شد!</string>
+    <string name="msg_tenant_updated">مستأجر با موفقیت به‌روزرسانی شد!</string>
+    <string name="add_tenant">افزودن مستأجر</string>
+    <string name="msg_maint_request_created">درخواست تعمیرات با موفقیت ایجاد شد!</string>
+    <string name="msg_maint_requests_resolved">درخواست‌های تعمیرات با موفقیت حل شدند!</string>
+    <string name="select_date">انتخاب تاریخ</string>
+    <string name="err_duplicate_unit_number">واحدی با این شماره قبلاً در این ملک وجود دارد.</string>
+    <string name="err_duplicate_lease_number">قراردادی با این شماره قبلاً در این سازمان وجود دارد.</string>
+    <string name="national_id">کد ملی</string>
+    <string name="edit_tenant_title_fmt">ویرایش مستأجر: %1$s</string>
+    <string name="edit_owner_title_fmt">ویرایش مالک: %1$s</string>
+
+    <!-- Repository Error Messages -->
+    <string name="err_registration_failed">ثبت‌نام ناموفق بود</string>
+    <string name="err_send_reset_email_failed">ارسال ایمیل بازیابی ناموفق بود</string>
+    <string name="err_create_org_failed">ایجاد سازمان ناموفق بود</string>
+    <string name="err_load_dashboard_failed">بارگذاری خلاصه داشبورد ناموفق بود</string>
+    <string name="err_load_payments_failed">بارگذاری پرداخت‌ها ناموفق بود</string>
+    <string name="err_load_expenses_failed">بارگذاری هزینه‌ها ناموفق بود</string>
+    <string name="err_load_installments_failed">بارگذاری اقساط ناموفق بود</string>
+    <string name="err_load_units_failed">بارگذاری واحدها ناموفق بود</string>
+    <string name="err_record_payment_failed">ثبت پرداخت ناموفق بود</string>
+    <string name="err_record_expense_failed">ثبت هزینه ناموفق بود</string>
+    <string name="err_void_payment_failed">باطل کردن پرداخت ناموفق بود</string>
+    <string name="err_load_leases_failed">بارگذاری قراردادها ناموفق بود</string>
+    <string name="err_load_tenants_failed">بارگذاری مستأجران ناموفق بود</string>
+    <string name="err_create_tenant_failed">ایجاد مستأجر ناموفق بود</string>
+    <string name="err_create_lease_failed">ایجاد قرارداد ناموفق بود</string>
+    <string name="err_update_tenant_failed">به‌روزرسانی مستأجر ناموفق بود</string>
+    <string name="err_load_notifications_failed">بارگذاری اعلان‌ها ناموفق بود</string>
+    <string name="err_mark_notification_read_failed">علامت‌گذاری اعلان به‌عنوان خوانده‌شده ناموفق بود</string>
+    <string name="err_load_maintenance_failed">بارگذاری درخواست‌های تعمیرات ناموفق بود</string>
+    <string name="err_create_maintenance_failed">ایجاد درخواست تعمیرات ناموفق بود</string>
+    <string name="err_update_maintenance_failed">به‌روزرسانی وضعیت تعمیرات ناموفق بود</string>
+    <string name="err_load_properties_failed">بارگذاری املاک ناموفق بود</string>
+    <string name="err_load_owners_failed">بارگذاری مالکان ناموفق بود</string>
+    <string name="err_create_owner_failed">ایجاد مالک ناموفق بود</string>
+    <string name="err_create_property_failed">ایجاد ملک ناموفق بود</string>
+    <string name="err_create_unit_failed">ایجاد واحد ناموفق بود</string>
+    <string name="err_update_property_failed">به‌روزرسانی ملک ناموفق بود</string>
+    <string name="err_update_unit_failed">به‌روزرسانی واحد ناموفق بود</string>
+    <string name="err_update_unit_status_failed">به‌روزرسانی وضعیت واحد ناموفق بود</string>
+    <string name="err_update_owner_failed">به‌روزرسانی مالک ناموفق بود</string>
+
+    <!-- More Menu Strings -->
+    <string name="more_title">بیشتر</string>
+    <string name="section_people_properties">افراد و املاک</string>
+    <string name="section_operations">عملیات</string>
+    <string name="section_system">سیستم</string>
+    <string name="owners_sub">مدیریت مالکان</string>
+    <string name="tenants_sub">مدیریت مستأجران</string>
+    <string name="maintenance_sub">پیگیری و مدیریت درخواست‌های تعمیرات واحدها</string>
+    <string name="notifications_sub">هشدارهای سررسید اقساط و پایان قراردادها</string>
+    <string name="installments_sub">مشاهده و فیلتر همه اقساط سررسیدشده</string>
+    <string name="report_sub">خلاصه درآمد، هزینه‌ها و نرخ اشغال</string>
+    <string name="settings_sub">تنظیمات برنامه</string>
+
+    <!-- Additional UI & error messages -->
+    <string name="navigate_back">بازگشت</string>
+    <string name="expense_date">تاریخ هزینه</string>
+    <string name="installments_list_fmt">اقساط: %1$s</string>
+    <string name="notif_installment_due_title">سررسید قسط اجاره</string>
+    <string name="notif_installment_due_body_fmt">قسط شماره %1$s (%2$s) در تاریخ %3$s سررسید می‌شود</string>
+    <string name="notif_lease_expiring_title">نزدیک شدن به پایان قرارداد</string>
+    <string name="notif_lease_expiring_body_fmt">یک قرارداد اجاره در تاریخ %1$s به پایان می‌رسد</string>
+    <string name="err_invalid_credentials">ایمیل یا رمز عبور نادرست است.</string>
+    <string name="err_email_not_confirmed">لطفاً پیش از ورود، ایمیل خود را تأیید کنید.</string>
+    <string name="err_user_already_exists">حساب کاربری با این ایمیل از قبل وجود دارد.</string>
+    <string name="err_weak_password">رمز عبور خیلی ضعیف است. حداقل 6 کاراکتر وارد کنید.</string>
+    <string name="err_rate_limit">تعداد درخواست‌ها زیاد است. لطفاً کمی صبر کرده و دوباره تلاش کنید.</string>
+    <string name="err_invalid_payment_date">تاریخ پرداخت نامعتبر است.</string>
+    <string name="err_already_voided">این پرداخت قبلاً باطل شده است.</string>
+    <string name="err_invalid_lease_status">این عملیات برای وضعیت فعلی قرارداد مجاز نیست.</string>
+</resources>

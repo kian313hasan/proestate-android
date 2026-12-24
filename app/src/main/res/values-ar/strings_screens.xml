@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="msg_confirm_email">تم إنشاء الحساب. يرجى تأكيد بريدك الإلكتروني ثم تسجيل الدخول.</string>
+
+    <string name="role_org_admin">مدير المؤسسة</string>
+    <string name="role_property_manager">مدير العقارات</string>
+    <string name="role_accountant">محاسب</string>
+    <string name="role_maintenance_staff">فني صيانة</string>
+    <string name="role_read_only">قراءة فقط</string>
+
+    <string name="installments_title">الأقساط المستحقة</string>
+    <string name="tenants_title">المستأجرون</string>
+    <string name="tenants_empty">لا يوجد مستأجرون</string>
+    <string name="tenants_empty_sub">أضف مستأجرين لتتمكن من إنشاء عقود الإيجار.</string>
+    <string name="owners_title">الملّاك</string>
+    <string name="owners_empty">لا يوجد ملّاك</string>
+    <string name="owners_empty_sub">أضف ملّاك العقارات لتتمكن من ربطهم بالعقارات.</string>
+
+    <!-- Cards -->
+    <string name="units_count_fmt">%1$s وحدة</string>
+    <string name="remaining_value_fmt">المتبقي: %1$s</string>
+    <string name="receipt_value_fmt">سند #%1$s</string>
+    <string name="installment_number_fmt">قسط #%1$s</string>
+
+    <!-- Audit log -->
+    <string name="audit_empty">لا يوجد سجل بعد</string>
+    <string name="audit_empty_sub">ستظهر هنا العمليات التي تمت على العقود والمدفوعات والمصروفات والصيانة.</string>
+    <string name="audit_action_insert">إضافة</string>
+    <string name="audit_action_update">تعديل</string>
+    <string name="audit_action_void">إلغاء</string>
+    <string name="audit_action_status_change">تغيير حالة</string>
+    <string name="audit_by_fmt">بواسطة: %1$s</string>
+    <string name="table_leases">العقود</string>
+    <string name="table_payments">المدفوعات</string>
+    <string name="table_expenses">المصروفات</string>
+    <string name="table_maintenance_requests">طلبات الصيانة</string>
+
+    <!-- Financial report -->
+    <string name="report_title">التقرير المالي</string>
+    <string name="report_no_data">لا تتوفر بيانات مالية</string>
+    <string name="report_section_revenue">ملخص الإيرادات والمصروفات</string>
+    <string name="report_section_properties">ملخص العقارات والوحدات</string>
+</resources>

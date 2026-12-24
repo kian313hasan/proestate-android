@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Validation -->
+    <string name="val_rent_required">Rent amount is required.</string>
+    <string name="val_rent_positive">Rent amount must be greater than zero.</string>
+    <string name="val_rent_max">Rent amount exceeds the allowed limit.</string>
+    <string name="val_deposit_required">Security deposit is required.</string>
+    <string name="val_deposit_negative">Security deposit cannot be negative.</string>
+    <string name="val_deposit_too_high">Security deposit is too high compared to the rent.</string>
+    <string name="val_start_required">Lease start date is required.</string>
+    <string name="val_end_required">Lease end date is required.</string>
+    <string name="val_end_after_start">Lease end date must be after the start date.</string>
+    <string name="val_lease_max_years_fmt">Lease duration exceeds the maximum (%1$d years).</string>
+    <string name="val_lease_min_days_fmt">Lease duration is below the minimum (%1$d days).</string>
+    <string name="val_payment_required">Payment amount is required.</string>
+    <string name="val_payment_positive">Payment amount must be greater than zero.</string>
+    <string name="val_payment_too_large">Payment amount is much larger than the expected amount.</string>
+    <string name="val_payment_date_required">Payment date is required.</string>
+    <string name="val_payment_date_future">Payment date cannot be in the future.</string>
+    <string name="val_expense_required">Expense amount is required.</string>
+    <string name="val_expense_positive">Expense amount must be greater than zero.</string>
+    <string name="val_expense_max">Expense amount exceeds the allowed limit.</string>
+    <string name="val_expense_desc_required">Expense description is required.</string>
+    <string name="val_expense_desc_too_long">Expense description is too long (maximum 500 characters).</string>
+    <string name="val_field_required_fmt">%1$s is required.</string>
+    <string name="val_min_length_fmt">%1$s must contain at least %2$d characters.</string>
+    <string name="val_email_invalid">Invalid email address.</string>
+    <string name="val_phone_invalid">Invalid phone number.</string>
+    <string name="val_number_format_invalid">Enter a valid plain number (scientific notation is not allowed).</string>
+    <string name="val_decimal_places_max">Enter at most 2 decimal places.</string>
+    <string name="val_amount_non_negative">Enter a valid amount of zero or more.</string>
+    <string name="val_amount_out_of_range">Amount exceeds the maximum allowed value (9,999,999,999.99).</string>
+    <string name="val_area_invalid">Enter a valid non-negative area.</string>
+    <string name="val_area_out_of_range">Area exceeds the maximum allowed value (999,999.99 m²).</string>
+
+    <!-- Backend / operation messages (unique to validation) -->
+    <string name="msg_lease_terminated_cancelled_fmt">Lease terminated and %1$s future installment(s) cancelled.</string>
+    <string name="msg_lease_terminated_partial_fmt">Lease terminated, but %1$s future installment(s) were NOT cancelled because your role cannot modify installments. Ask an Organization Admin or an Accountant to cancel them.</string>
+</resources>

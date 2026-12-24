@@ -1,0 +1,9 @@
+# Configuration for dependency review action
+# Fails on high/critical severity vulnerabilities
+
+fail-on-severity: high
+
+# Ignore specific advisories if needed (false positives)
+# ignore-vulnerabilities:
+#   - CVE-xxxx-xxxx
+#   - GHSA-xxxx-xxxx-xxxx
