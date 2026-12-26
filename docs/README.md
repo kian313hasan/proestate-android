@@ -25,7 +25,7 @@ Welcome to the ProEstate documentation hub. Docs are organized by audience so de
 | Document | Language | Audience | Summary |
 |---|:---:|---|---|
 | [Testing & Verification](testing-and-verification.md) | EN | Developers / Evaluators | Exact unit test & lint XML counts, CI workflow overview, SQL script scope, and Verified vs. Unverified matrix |
-| [Screenshots Guide](screenshots/README.md) | EN | Maintainers / Reviewers | Recommended real device screenshots to capture, privacy checklist, and gallery template |
+| [Screenshots Gallery](screenshots/README.md) | EN | Evaluators / Visitors | All `11` genuine Android phone screenshots (EN Light/Dark, AR RTL) and capture notes |
 
 ## Transparency & Contributing
 

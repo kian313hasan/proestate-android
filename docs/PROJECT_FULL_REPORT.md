@@ -91,7 +91,7 @@ Routing is managed directly with Compose state inside [MainActivity.kt](../app/s
 | Android resources (`app/src/main/res`) | `39` | `12` string XMLs (`440` keys x `3` locales), `colors.xml`, `themes.xml`, `3` XML configs, `2` adaptive icon XMLs, `20` mipmap PNGs |
 | Automated tests (`app/src/test` + `androidTest`) | `24` | `22` unit-test suites + `FakeRepositories.kt` + `ExampleInstrumentedTest.kt` |
 | Supabase (`supabase/`) | `17` | `15` migrations (`001`–`015`), `2` SQL verification scripts |
-| Documentation (`docs/`) | `10` | `README.md`, `architecture.md`, `database-architecture.md`, `setup-and-troubleshooting.md`, `testing-and-verification.md`, `ai-usage.md`, `screenshots/README.md`, `PROJECT_FULL_REPORT.md`, `02_Architecture_and_Design.md`, `04_User_Manual.md` |
+| Documentation (`docs/`) | `21` | `10` Markdown guides (`README.md`, `architecture.md`, `database-architecture.md`, `setup-and-troubleshooting.md`, `testing-and-verification.md`, `ai-usage.md`, `screenshots/README.md`, `PROJECT_FULL_REPORT.md`, `02_Architecture_and_Design.md`, `04_User_Manual.md`) + `11` genuine phone screenshots (`docs/screenshots/*.png`) |
 
 ---
 

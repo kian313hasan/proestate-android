@@ -1,45 +1,59 @@
-# ProEstate Screenshots Guide
+# ProEstate Screenshots Gallery
 
-No genuine device or emulator screenshots are currently committed to this repository. Rather than committing mockups or generated illustrations, this directory defines the recommended set of **real** screenshots to capture from ProEstate running against a configured test Supabase backend.
-
----
-
-## Recommended Screenshots to Capture
-
-| # | Suggested Filename | Screen | Language / Theme | What to Showcase |
-|---:|---|---|---|---|
-| `01` | `01-login-en-light.png` | `LoginScreen` | EN · Light | Branding, sign-in card, language switcher |
-| `02` | `02-org-setup.png` | `OrganizationSetupScreen` | EN · Light | Organization picker and atomic org creation |
-| `03` | `03-dashboard-en-light.png` | `DashboardScreen` | EN · Light | Occupancy KPIs, revenue/overdue/expenses/NOI, quick actions |
-| `04` | `04-dashboard-en-dark.png` | `DashboardScreen` | EN · Dark | Material 3 dark theme contrast & semantic status colors |
-| `05` | `05-dashboard-ar-rtl.png` | `DashboardScreen` | AR · Light (RTL) | Arabic RTL mirroring, Latin numerals (`nu=latn`), BiDi isolation |
-| `06` | `06-properties-units.png` | `PropertiesScreen` | EN · Light | Properties and units with live occupancy/maintenance badges |
-| `07` | `07-leases-installments.png` | `LeasesScreen` | EN · Light | Active lease detail view with generated installment schedule |
-| `08` | `08-finance-payments.png` | `FinanceScreen` | EN · Light | Payments ledger, partial/paid status badges, expense recording |
-| `09` | `09-financial-report.png` | `FinancialReportScreen` | EN · Light | Portfolio financial and occupancy summary |
-| `10` | `10-maintenance-fa-rtl.png` | `MaintenanceScreen` | FA · Dark (RTL) | Persian RTL support, priority/status filters |
-
-*(Optional bonus: `11-audit-logs.png` showing `AuditLogsScreen` signed in as `ORG_ADMIN`.)*
+All images below are **genuine screenshots** captured directly from **ProEstate** running on an Android phone (`1220×2712` px) using synthetic demo data (`E2E Main Org`). No mockups or generated illustrations are used.
 
 ---
 
-## Capture & Privacy Checklist
+## Gallery (`11` Genuine Captures)
 
-Before committing any screenshot:
+### Core Portfolio & Dashboard (English · Light)
 
-- Use **synthetic demo data only** (no real tenant names, phone numbers, national IDs, or personal email addresses).
-- Do not expose Supabase project URLs, tokens, or `local.properties` values in screenshots or error toasts.
-- Keep a consistent portrait phone resolution and hide sensitive notifications from the Android status bar.
-- Preserve `design/icon_source.png` and launcher mipmap icons unmodified.
+| Dashboard (Light) | Property & Units | Leases & Contracts |
+| :---: | :---: | :---: |
+| <img src="dashboard-en.png" width="215" alt="Dashboard Light Mode" /> | <img src="units-en.png" width="215" alt="Property and Units" /> | <img src="leases-en.png" width="215" alt="Leases and Contracts" /> |
+
+### Finance, Operations & Navigation (English · Light)
+
+| Due Installments | Payment Receipts | Financial Report |
+| :---: | :---: | :---: |
+| <img src="installments-en.png" width="215" alt="Due Installments" /> | <img src="payments-en.png" width="215" alt="Payment Receipts" /> | <img src="financial-report-en.png" width="215" alt="Financial Report" /> |
+
+| Tenants | More Navigation Hub |
+| :---: | :---: |
+| <img src="tenants-en.png" width="215" alt="Tenants list" /> | <img src="more-en.png" width="215" alt="More navigation hub" /> |
+
+### Dark Theme & Arabic RTL Showcase
+
+| Dashboard (English · Dark) | Dashboard (Arabic · RTL · Dark) | Leases (Arabic · RTL · Dark) |
+| :---: | :---: | :---: |
+| <img src="dashboard-dark-en.png" width="215" alt="Dashboard Dark Mode" /> | <img src="dashboard-ar-rtl.png" width="215" alt="Arabic RTL Dashboard" /> | <img src="leases-ar-rtl.png" width="215" alt="Arabic RTL Leases" /> |
 
 ---
 
-## Ready-to-Use Gallery Snippet for `README.md`
+## Captured Files Inventory
 
-Once the real PNGs are added to `docs/screenshots/`, replace the placeholder note in `README.md` with a compact table such as:
+| File | Screen | Language / Direction | Theme | Dimensions |
+|---|---|---|---|---|
+| `dashboard-en.png` | `DashboardScreen` | EN · LTR | Light | `1220×2712` |
+| `dashboard-dark-en.png` | `DashboardScreen` | EN · LTR | Dark | `1220×2712` |
+| `units-en.png` | `PropertiesScreen` (Units view) | EN · LTR | Light | `1220×2712` |
+| `leases-en.png` | `LeasesScreen` | EN · LTR | Light | `1220×2712` |
+| `installments-en.png` | `InstallmentsGlobalScreen` | EN · LTR | Light | `1220×2712` |
+| `payments-en.png` | `FinanceScreen` (Payments tab) | EN · LTR | Light | `1220×2712` |
+| `financial-report-en.png` | `FinancialReportScreen` | EN · LTR | Light | `1220×2712` |
+| `tenants-en.png` | `TenantsScreen` | EN · LTR | Light | `1220×2712` |
+| `more-en.png` | `MoreScreen` | EN · LTR | Light | `1220×2712` |
+| `dashboard-ar-rtl.png` | `DashboardScreen` | AR · RTL | Dark | `1220×2712` |
+| `leases-ar-rtl.png` | `LeasesScreen` | AR · RTL | Dark | `1220×2712` |
 
-```markdown
-| Login | Dashboard (Light) | Dashboard (Dark) | Arabic RTL |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/01-login-en-light.png" width="190" alt="Login screen" /> | <img src="docs/screenshots/03-dashboard-en-light.png" width="190" alt="Dashboard light mode" /> | <img src="docs/screenshots/04-dashboard-en-dark.png" width="190" alt="Dashboard dark mode" /> | <img src="docs/screenshots/05-dashboard-ar-rtl.png" width="190" alt="Arabic RTL dashboard" /> |
-```
+---
+
+## Screens Intentionally Skipped
+
+- **Login & Organization Setup:** Skipped to avoid signing out of the active session on the phone and to avoid displaying development/test organization names on the public repository.
+- **Expenses, Maintenance Requests & Properties list (`E2E Main Org`):** Omitted from the public gallery because existing synthetic records on those views contained long stress-test text strings (`LongStreetAddressSegment...`, `LongTitleSegment...`, repeated description words) intended for overflow testing.
+- **Audit Log:** Omitted because entries displayed a profile display name alongside repeated stress-test titles.
+- **Notifications:** Not included in the public showcase gallery.
+- **Persian (`fa`) RTL:** Supported in the app (`440` keys), not captured in this batch.
+
+If you later populate clean showcase records or sign out safely on a test device, you can add `login-en.png`, `expenses-en.png`, `maintenance-en.png`, and `dashboard-fa-rtl.png` here using synthetic data only (no real emails, tokens, phone numbers, or personal names).

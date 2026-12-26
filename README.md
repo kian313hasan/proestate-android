@@ -4,9 +4,9 @@
 
 # ProEstate
 
-**Smart Real Estate Management System**
+**Smart Real Estate Management System — University Graduation Project**
 
-Multi-tenant native Android property management application built with **Kotlin**, **Jetpack Compose**, **Material 3**, and **Supabase** (PostgreSQL, Auth, and PostgREST RPCs).
+A multi-tenant native Android property management application built with **Kotlin**, **Jetpack Compose**, **Material 3**, and **Supabase** (PostgreSQL, Auth, and PostgREST RPCs).
 
 [![Android CI](https://github.com/kian313hasan/proestate-android/actions/workflows/android.yml/badge.svg)](https://github.com/kian313hasan/proestate-android/actions/workflows/android.yml)
 ![Platform](https://img.shields.io/badge/Platform-Android%20API%2026%2B-3DDC84?logo=android&logoColor=white)
@@ -22,12 +22,12 @@ Multi-tenant native Android property management application built with **Kotlin*
 ## Table of Contents
 
 - [Overview](#overview)
+- [Screenshots](#screenshots)
 - [Key Features](#key-features)
-- [User Roles](#user-roles)
-- [Visual Overview & Screenshots](#visual-overview--screenshots)
+- [User Roles & Permissions](#user-roles--permissions)
 - [Technology Stack](#technology-stack)
 - [Architecture & Repository Structure](#architecture--repository-structure)
-- [Setup & Quick Start](#setup--quick-start)
+- [Installation & Setup](#installation--setup)
 - [Testing & CI](#testing--ci)
 - [Known Limitations](#known-limitations)
 - [Documentation](#documentation)
@@ -39,50 +39,73 @@ Multi-tenant native Android property management application built with **Kotlin*
 
 ## Overview
 
-**ProEstate** is an academic software engineering and open-source portfolio project designed to help property management teams manage portfolios across isolated organizations (`organizations`). It pairs a native Android client with a PostgreSQL/Supabase backend enforcing Row-Level Security (RLS), composite tenant foreign keys, GiST lease non-overlap constraints, and atomic RPCs for financial and lease mutations.
+**ProEstate** is a university graduation project and open-source Android portfolio application designed to solve common real-estate portfolio management challenges—preventing double-booked leases, tracking rent installments and partial payments accurately, isolating multiple agencies securely, and supporting multilingual RTL workflows on mobile.
 
-The application requires an active internet connection and a configured Supabase project to run end-to-end. Debug builds, JVM unit tests, and Android Lint run locally without backend credentials.
+It pairs a modern native Android client (MVVM with Jetpack Compose and Material 3) with a **Supabase / PostgreSQL** backend enforcing Row-Level Security (RLS), composite tenant foreign keys, GiST lease non-overlap constraints, and atomic RPCs for financial operations. Running the app end-to-end requires an active internet connection and a configured Supabase project; debug builds, unit tests, and lint run locally without backend credentials.
+
+---
+
+## Screenshots
+
+Genuine screenshots captured directly from ProEstate running on an Android phone using synthetic demo data (`E2E Main Org`).
+
+### Core Portfolio & Dashboard
+
+| Dashboard (Light) | Property & Units | Leases & Contracts |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/dashboard-en.png" width="215" alt="ProEstate Dashboard Light Mode" /> | <img src="docs/screenshots/units-en.png" width="215" alt="ProEstate Property and Units" /> | <img src="docs/screenshots/leases-en.png" width="215" alt="ProEstate Leases and Contracts" /> |
+
+### Finance & Reporting
+
+| Due Installments | Payment Receipts | Financial Report |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/installments-en.png" width="215" alt="ProEstate Due Installments" /> | <img src="docs/screenshots/payments-en.png" width="215" alt="ProEstate Payment Receipts" /> | <img src="docs/screenshots/financial-report-en.png" width="215" alt="ProEstate Financial Report" /> |
+
+### Dark Theme & Arabic RTL Support
+
+| Dashboard (Dark) | Dashboard (Arabic RTL) | Leases (Arabic RTL) |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/dashboard-dark-en.png" width="215" alt="ProEstate Dashboard Dark Mode" /> | <img src="docs/screenshots/dashboard-ar-rtl.png" width="215" alt="ProEstate Arabic RTL Dashboard" /> | <img src="docs/screenshots/leases-ar-rtl.png" width="215" alt="ProEstate Arabic RTL Leases" /> |
+
+See [docs/screenshots/README.md](docs/screenshots/README.md) for the full `11`-screenshot gallery (including **Tenants** and **More**) and notes on screens intentionally omitted to protect active session/privacy.
 
 ---
 
 ## Key Features
 
-Status legend: **Unit-tested** (covered by automated JVM tests), **Device-tested** (`ORG_ADMIN` & cross-org isolation only), **Unverified E2E** (implemented in code; not verified end-to-end against a live backend).
-
 ### Authentication & Multi-Tenancy
-- Email/password sign-in and sign-out via Supabase Auth *(sign-in device-tested for `ORG_ADMIN`; offline sign-out caveat documented below)*
-- Email sign-up and password reset dialogs *(implemented in code; **Unverified E2E**)*
-- Multi-organization listing, switching, and atomic creation (`create_organization_with_admin`) with 3-letter currency code validation *(unit-tested & device-tested)*
+- Email/password sign-in, sign-out, sign-up, and password reset via Supabase Auth *(sign-up & password reset implemented in code; live device testing covered sign-in & org flows)*
+- Multi-organization picker, switching, and atomic organization creation (`create_organization_with_admin`) with 3-letter currency code validation
 
 ### Portfolio & Properties
-- Owners, properties (`BUILDING`, `VILLA`, `COMPOUND`, `COMMERCIAL_TOWER`, `WAREHOUSE`), and units CRUD *(unit-tested & device-tested)*
-- Dynamic occupancy view (`units_with_occupancy`) and unit operational maintenance toggle with bidirectional lease/maintenance guards *(unit-tested & SQL trigger-defined)*
+- Owners, properties (`BUILDING`, `VILLA`, `COMPOUND`, `COMMERCIAL_TOWER`, `WAREHOUSE`), and units CRUD
+- Dynamic occupancy tracking (`units_with_occupancy`) and operational maintenance status toggles with bidirectional lease/maintenance guards
 
 ### Leases & Installments
-- Tenants CRUD and inline tenant creation during lease creation *(unit-tested & device-tested)*
-- Atomic lease activation (`create_and_activate_lease`) with automatic installment schedule generation and early termination (`terminate_lease`) *(unit-tested; known DTO/timezone caveats listed in [Technical Reference](docs/PROJECT_FULL_REPORT.md#15-known-issues-and-technical-limitations))*
+- Tenants CRUD (standalone or inline during lease creation)
+- Atomic lease creation (`create_and_activate_lease`) with automatic installment scheduling and early termination (`terminate_lease`)
 
 ### Finance & Maintenance
-- Full and partial rent payments (`record_installment_payment`), overpayment prevention, and payment voiding with reason tracking (`void_payment`) *(unit-tested; RPC-only writes in migration `014`)*
-- Operating expenses per property or unit *(unit-tested; known non-USD currency & audit-trigger defects documented below)*
-- Maintenance requests with priority levels, status transitions, and combined filters *(unit-tested)*
+- Full and partial rent payments (`record_installment_payment`), overpayment prevention, and payment voiding with reason tracking (`void_payment`)
+- Operating expenses recorded per property or unit
+- Maintenance requests with priority levels, status transitions, and combined filters
 
 ### Analytics, Audit & Multilingual UX
-- Executive dashboard and financial report (occupancy rate, collected revenue, overdue total, expenses, NOI) *(unit-tested)*
-- On-demand due installment and lease expiry notifications (`generate_due_notifications`) *(unit-tested; no push/background jobs)*
-- Immutable trigger-populated audit log restricted to `ORG_ADMIN` and `READ_ONLY` *(unit-tested; `READ_ONLY` **Unverified E2E** on device)*
-- Trilingual interface (**English** LTR, **Arabic** RTL, **Persian** RTL) with `440` keys per locale, Latin digits (`nu=latn`), Unicode BiDi isolation, and Light/Dark themes *(parity verified by `I18nVerificationTest`)*
+- Executive dashboard and financial report summarizing occupancy, collected revenue, overdue installments, expenses, and NOI
+- On-demand due installment and lease expiry notifications (`generate_due_notifications`)
+- Immutable trigger-populated audit log restricted to `ORG_ADMIN` and `READ_ONLY`
+- Trilingual interface (**English** LTR, **Arabic** RTL, **Persian** RTL) with `440` keys per locale, Latin digits (`nu=latn`), Unicode BiDi isolation, and Light/Dark themes
 
 ### Core Business Rules Enforced in Code & SQL
 - **Tenant isolation:** All `16` public tables enable RLS (`TO authenticated`; `anon` denied) with composite `(id, organization_id)` foreign keys.
 - **No double-booking:** GiST exclusion index on `[start_date, effective_end_date)` prevents overlapping active/reserved leases on the same unit.
-- **Maintenance/lease guards:** Database triggers block activating a lease on an `UNDER_MAINTENANCE` unit and setting an actively leased unit to `UNDER_MAINTENANCE`.
-- **RPC-only financial ledger:** Direct client writes to `rent_installments`, `payments`, and `payment_allocations` are revoked (`014`); mutations run through `SECURITY DEFINER` RPCs.
-- **Role alignment:** UI guards in `RolePermissions.kt` mirror SQL RLS policies (`audit_logs` reads limited to `ORG_ADMIN` and `READ_ONLY`).
+- **Maintenance/lease guards:** Database triggers prevent leasing an `UNDER_MAINTENANCE` unit and placing an actively leased unit under maintenance.
+- **RPC-only financial ledger:** Direct client writes to `rent_installments`, `payments`, and `payment_allocations` are revoked (`014`); mutations execute through `SECURITY DEFINER` RPCs.
+- **Aligned access control:** UI guards in `RolePermissions.kt` mirror PostgreSQL RLS policies (`audit_logs` reads limited to `ORG_ADMIN` and `READ_ONLY`).
 
 ---
 
-## User Roles
+## User Roles & Permissions
 
 | Role | Owners, Properties, Units & Tenants | Leases | Payments & Expenses | Maintenance | Financial Report & Notifications | Audit Logs |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -92,24 +115,7 @@ Status legend: **Unit-tested** (covered by automated JVM tests), **Device-tested
 | `MAINTENANCE_STAFF` | Read | Read | Read | Create / Update | Read | — |
 | `READ_ONLY` | Read | Read | Read | Read | Read | **Read** |
 
-- Additional team members and non-admin roles are currently assigned via the **Supabase Dashboard** (no in-app member management screen yet).
-- **Verification note:** Historical live device testing covered `ORG_ADMIN` and cross-organization isolation only; the other four roles are verified via JVM unit tests and SQL policy inspection (**Unverified E2E** on device).
-
----
-
-## Visual Overview & Screenshots
-
-> **Screenshots status:** No genuine device screenshots are committed yet. Rather than using mockups or generated images, [docs/screenshots/README.md](docs/screenshots/README.md) lists the `10` recommended screens to capture from a real emulator or device.
-
-```mermaid
-flowchart LR
-    UI["Jetpack Compose UI\n(15 Screens · Material 3 · EN/AR/FA)"] --> VM["8 StateFlow ViewModels"]
-    VM --> DOM["Domain Layer\n(Models · 7 Repo Interfaces · Validator)"]
-    VM --> CORE["Core Utilities\n(RolePermissions · UiText · Formatters)"]
-    DATA["Data Layer\n(7 RepoImpls · DTOs · Mappers · DataStore)"] --> DOM
-    DATA --> SB["Supabase Backend\n(Auth · PostgREST · RPCs · PostgreSQL RLS)"]
-    DATA --> DS["PreferencesDataStore\n(Active Org Session)"]
-```
+Additional members and non-admin roles are currently assigned through the **Supabase Dashboard**. All five roles are covered by JVM unit tests and SQL RLS policies; live device testing covered `ORG_ADMIN` and cross-organization isolation.
 
 ---
 
@@ -128,7 +134,17 @@ flowchart LR
 
 ## Architecture & Repository Structure
 
-ProEstate uses a single-module (`:app`, `com.proestate.app`) four-layer **MVVM** architecture with manual constructor DI (`DefaultAppContainer`, `AppViewModelProvider.Factory`) and manual Compose state navigation inside `MainActivity.kt` using `ProEstateDestinations` (no Hilt/Koin, no `navigation-compose`).
+ProEstate uses a single-module (`:app`, `com.proestate.app`) four-layer **MVVM** architecture with manual constructor DI (`DefaultAppContainer`, `AppViewModelProvider.Factory`) and manual Compose state navigation inside `MainActivity.kt` (`15` screens, `8` ViewModels).
+
+```mermaid
+flowchart LR
+    UI["Jetpack Compose UI\n(15 Screens · Material 3 · EN/AR/FA)"] --> VM["8 StateFlow ViewModels"]
+    VM --> DOM["Domain Layer\n(Models · 7 Repo Interfaces · Validator)"]
+    VM --> CORE["Core Utilities\n(RolePermissions · UiText · Formatters)"]
+    DATA["Data Layer\n(7 RepoImpls · DTOs · Mappers · DataStore)"] --> DOM
+    DATA --> SB["Supabase Backend\n(Auth · PostgREST · RPCs · PostgreSQL RLS)"]
+    DATA --> DS["PreferencesDataStore\n(Active Org Session)"]
+```
 
 ```text
 proestate-android/
@@ -143,35 +159,35 @@ proestate-android/
 │   ├── test/                       # 22 JVM unit test suites + FakeRepositories.kt
 │   └── androidTest/                # Instrumented context test (ExampleInstrumentedTest.kt)
 ├── design/icon_source.png          # Original Gemini-generated app icon source (preserved unmodified)
-├── docs/                           # Modular EN engineering docs + AR architecture & user manuals
+├── docs/                           # Modular EN engineering docs, genuine screenshots & AR manuals
 └── supabase/
     ├── migrations/                 # Immutable SQL migrations 001–015
     └── tests/                      # 2 rolled-back SQL constraint & trigger verification scripts
 ```
 
-See [docs/architecture.md](docs/architecture.md) for layered diagrams and screen navigation, and [docs/database-architecture.md](docs/database-architecture.md) for the ERD, RPC contracts, and RLS matrix.
+See [docs/architecture.md](docs/architecture.md) and [docs/database-architecture.md](docs/database-architecture.md) for detailed diagrams, navigation flow, ERD, RPC signatures, and RLS policies.
 
 ---
 
-## Setup & Quick Start
+## Installation & Setup
 
-**Prerequisites:** Android Studio bundling **JBR 25** (or standalone **JDK 25**), **Android SDK Platform 35** (Build Tools `35.0.0+`), **Git**, and a **Supabase** project (required to run against a backend).
+**Prerequisites:** Android Studio bundling **JBR 25** (or standalone **JDK 25**), **Android SDK Platform 35** (Build Tools `35.0.0+`), **Git**, and a **Supabase** project.
 
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/kian313hasan/proestate-android.git
    cd proestate-android
    ```
-2. **Provision Supabase:** Create a project, run `supabase/migrations/001` through `015` in exact numeric order in the SQL Editor, confirm Email Auth is enabled, and verify the private `organization-files` Storage bucket exists. *(Note: clean-room replay of `001`–`015` on an empty disposable PostgreSQL 15+ database has **not** yet been executed in this repository audit.)*
+2. **Provision Supabase:** Create a project, run `supabase/migrations/001` through `015` in exact numeric order in the SQL Editor, enable Email Auth, and verify the private `organization-files` Storage bucket exists. *(Fresh empty-DB replay of `001`–`015` has not yet been re-executed in automated CI.)*
 3. **Configure `local.properties`** (ignored by Git):
    ```powershell
    Copy-Item local.properties.example local.properties   # Linux/macOS: cp local.properties.example local.properties
    ```
    Set `sdk.dir`, `SUPABASE_URL`, and `SUPABASE_ANON_KEY` (never use the `service_role` key in client builds).
 4. **Build and run:** Open in Android Studio and launch on an Android 8.0+ (API 26+) device/emulator, or run `./gradlew installDebug` (Windows: `.\gradlew.bat installDebug`).
-5. **First account:** Register a user in the app and create an organization; the creator is assigned `ORG_ADMIN`.
+5. **First account:** Register a user in the app and create an organization; the creator is automatically assigned `ORG_ADMIN`.
 
-For full prerequisites, verification checks, and troubleshooting, see [docs/setup-and-troubleshooting.md](docs/setup-and-troubleshooting.md).
+For full steps and troubleshooting, see [docs/setup-and-troubleshooting.md](docs/setup-and-troubleshooting.md).
 
 ---
 
@@ -191,25 +207,21 @@ $env:ANDROID_HOME = "<path-to-android-sdk>"
 JAVA_HOME="<path-to-jdk-25>" ANDROID_HOME="<path-to-android-sdk>" ./gradlew assembleDebug testDebugUnitTest lintDebug --console=plain
 ```
 
-**Fresh local verification results** (JDK `25`, isolated clone without `local.properties`):
-- **JVM Unit Tests:** `22` suites, `207` passed, `0` failed, `0` errors, `0` skipped (`app/build/test-results/testDebugUnitTest/TEST-*.xml`)
-- **Android Lint:** `0` errors, `46` warnings, `0` hints (`app/build/reports/lint-results-debug.xml`)
-- **Debug APK:** Built (`app/build/outputs/apk/debug/app-debug.apk`, `24,454,193` bytes)
-- **GitHub Actions CI:** Runs `build-and-test`, full-history `gitleaks` `secret-scan`, and PR-only `dependency-review` *(PR job unverified until the first pull request)*.
+- **JVM Unit Tests:** `22` suites, `207` passed, `0` failed, `0` errors, `0` skipped
+- **Android Lint:** `0` errors, `46` warnings, `0` hints
+- **GitHub Actions CI:** Runs `build-and-test`, full-history `gitleaks` `secret-scan`, and PR-only `dependency-review` *(PR job unverified until the first pull request)*
 
-Unit tests do **not** replace end-to-end device testing against a live Supabase backend. See [docs/testing-and-verification.md](docs/testing-and-verification.md) for the full suite breakdown and Verified vs. Unverified matrix.
+Automated JVM tests complement—rather than replace—live device testing against a configured Supabase backend. See [docs/testing-and-verification.md](docs/testing-and-verification.md).
 
 ---
 
 ## Known Limitations
 
-- **Online-only:** No offline cache, local database, or background sync queue.
-- **No push/scheduled jobs, export, or attachment/member UI:** Notifications run on demand; no PDF/CSV export; `attachments` / `organization-files` exist in SQL only (no upload UI); member invitations/roles are managed in Supabase Dashboard.
-- **Release hardening pending:** `isMinifyEnabled = false` and no release signing configuration.
-- **Unverified areas:** Email sign-up/password reset E2E, live device testing of the 4 non-admin roles, and clean-room replay of migrations `001`–`015` on an empty database.
-- **Open code/SQL defects tracked for a future fix task:** Expense insert omits `currency_code` (defaults to `USD`); `process_audit_log()` references `OLD.status` on `expenses` updates; `record_installment_payment()` does not reject `CANCELLED` installments and generates a fresh idempotency UUID per call; composite FKs using `ON DELETE SET NULL` target `NOT NULL organization_id`; offline `signOut()` skips local session clear; blank `BuildConfig` throws on launch; UTC vs. local midnight date skew; `READ_ONLY` RLS gaps on `attachments`, `storage.objects`, and `generate_due_notifications`.
-
-Full details and planned roadmap items are tracked in [docs/PROJECT_FULL_REPORT.md](docs/PROJECT_FULL_REPORT.md#15-known-issues-and-technical-limitations) and [docs/database-architecture.md](docs/database-architecture.md#7-verification-status--known-sql-caveats).
+- **Online-only:** Requires active connectivity and a Supabase backend (no offline cache or background sync).
+- **Scoped MVP omissions:** No push/scheduled notifications, no PDF/CSV export, no attachments upload UI (`attachments` / `organization-files` exist in SQL only), and no in-app member management screen.
+- **Release hardening pending:** `isMinifyEnabled = false` and no release signing config is included.
+- **Verification boundaries:** Live device testing covered `ORG_ADMIN` and cross-org isolation; email sign-up/password reset E2E, the four non-admin roles on device, and fresh empty-DB migration replay remain unverified.
+- **Tracked engineering caveats:** Known code and SQL defects are transparently documented for future work in [docs/PROJECT_FULL_REPORT.md](docs/PROJECT_FULL_REPORT.md#15-known-issues-and-technical-limitations) and [docs/database-architecture.md](docs/database-architecture.md#7-verification-status--known-sql-caveats).
 
 ---
 
@@ -217,13 +229,13 @@ Full details and planned roadmap items are tracked in [docs/PROJECT_FULL_REPORT.
 
 | Document | Language | Description |
 |---|:---:|---|
-| [Documentation Hub](docs/README.md) | EN | Navigation guide across all repository docs |
-| [Architecture Guide](docs/architecture.md) | EN | 4-layer MVVM, DI, navigation map, RTL & Mermaid diagrams |
-| [Database Architecture](docs/database-architecture.md) | EN | 16-table ERD, migrations `001`–`015`, RPC contracts, RLS matrix & caveats |
-| [Setup & Troubleshooting](docs/setup-and-troubleshooting.md) | EN | Fresh-clone Android & Supabase runbook and common fixes |
-| [Testing & Verification](docs/testing-and-verification.md) | EN | Exact test/lint counts, CI jobs, SQL scripts & verification matrix |
-| [Screenshots Guide](docs/screenshots/README.md) | EN | Recommended real device screenshots to capture |
-| [AI Usage & Attribution](docs/ai-usage.md) | EN | Transparent disclosure of AI assistance and icon provenance |
+| [Documentation Hub](docs/README.md) | EN | Navigation guide across all project docs |
+| [Architecture Guide](docs/architecture.md) | EN | 4-layer MVVM, DI, navigation map & Mermaid diagrams |
+| [Database Architecture](docs/database-architecture.md) | EN | 16-table ERD, migrations `001`–`015`, RPCs, RLS matrix & caveats |
+| [Setup & Troubleshooting](docs/setup-and-troubleshooting.md) | EN | Fresh-clone Android & Supabase setup and common fixes |
+| [Testing & Verification](docs/testing-and-verification.md) | EN | Suite/lint breakdown, CI jobs & Verified vs. Unverified matrix |
+| [Screenshots Gallery](docs/screenshots/README.md) | EN | All `11` genuine phone screenshots & capture notes |
+| [AI Usage & Attribution](docs/ai-usage.md) | EN | Factual disclosure of AI assistance and icon provenance |
 | [Full Technical Reference](docs/PROJECT_FULL_REPORT.md) | EN | Consolidated 16-section engineering reference |
 | [Architecture & Design](docs/02_Architecture_and_Design.md) | AR | Arabic architectural overview |
 | [User & Setup Manual](docs/04_User_Manual.md) | AR | Arabic setup and usage guide |
@@ -232,13 +244,13 @@ Full details and planned roadmap items are tracked in [docs/PROJECT_FULL_REPORT.
 
 ## AI-Assisted Development
 
-ProEstate uses AI tools responsibly for engineering review, test support, documentation editing, and visual asset creation—including the existing app icon (`design/icon_source.png`), which was generated with **Google Gemini** and preserved unchanged. All code, tests, and documentation claims are reviewed and verified against the repository; see [docs/ai-usage.md](docs/ai-usage.md).
+AI tools were used responsibly during development and documentation for review support, test assistance, documentation editing, and visual asset creation—including the existing app icon (`design/icon_source.png`), which was generated with **Google Gemini** and preserved unmodified. All code, tests, and documentation were reviewed and verified against the project; see [docs/ai-usage.md](docs/ai-usage.md).
 
 ---
 
 ## Contributing
 
-Contributions are welcome. Please review [CONTRIBUTING.md](CONTRIBUTING.md) for branching rules, Conventional Commits, JDK 25 verification commands, 3-locale string parity, and the immutable migration policy (`016+` for new schema changes).
+Contributions are welcome. Please review [CONTRIBUTING.md](CONTRIBUTING.md) for branching rules, Conventional Commits, JDK 25 checks, 3-locale string parity, and the immutable migration policy (`016+` for new schema changes).
 
 ---
 
