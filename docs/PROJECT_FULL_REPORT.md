@@ -20,6 +20,8 @@
 12. [Performance Characteristics](#12-performance-characteristics)
 13. [Development Environment](#13-development-environment)
 14. [Installation and Setup](#14-installation-and-setup)
+15. [Known Issues and Technical Limitations](#15-known-issues-and-technical-limitations)
+16. [Future Roadmap (Planned)](#16-future-roadmap-planned)
 
 ---
 
@@ -39,7 +41,7 @@
 | Purpose | Multi-tenant real-estate portfolio, lease, installment, payment, expense, maintenance, and audit-log management |
 | License | MIT ([LICENSE](../LICENSE)) |
 
-Related documentation: [README.md](../README.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [02_Architecture_and_Design.md](02_Architecture_and_Design.md) (Arabic), [04_User_Manual.md](04_User_Manual.md) (Arabic).
+Related documentation: [README.md](../README.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [Documentation Hub](README.md), [Architecture Guide](architecture.md), [Database Architecture](database-architecture.md), [Setup & Troubleshooting](setup-and-troubleshooting.md), [Testing & Verification](testing-and-verification.md), [AI Usage](ai-usage.md), [02_Architecture_and_Design.md](02_Architecture_and_Design.md) (Arabic), [04_User_Manual.md](04_User_Manual.md) (Arabic).
 
 ---
 
@@ -89,7 +91,7 @@ Routing is managed directly with Compose state inside [MainActivity.kt](../app/s
 | Android resources (`app/src/main/res`) | `39` | `12` string XMLs (`440` keys x `3` locales), `colors.xml`, `themes.xml`, `3` XML configs, `2` adaptive icon XMLs, `20` mipmap PNGs |
 | Automated tests (`app/src/test` + `androidTest`) | `24` | `22` unit-test suites + `FakeRepositories.kt` + `ExampleInstrumentedTest.kt` |
 | Supabase (`supabase/`) | `17` | `15` migrations (`001`–`015`), `2` SQL verification scripts |
-| Documentation (`docs/`) | `3` | `PROJECT_FULL_REPORT.md`, `02_Architecture_and_Design.md`, `04_User_Manual.md` |
+| Documentation (`docs/`) | `10` | `README.md`, `architecture.md`, `database-architecture.md`, `setup-and-troubleshooting.md`, `testing-and-verification.md`, `ai-usage.md`, `screenshots/README.md`, `PROJECT_FULL_REPORT.md`, `02_Architecture_and_Design.md`, `04_User_Manual.md` |
 
 ---
 
@@ -244,15 +246,16 @@ Stores `active_org_id`, `active_org_name`, `active_org_role`, and `active_org_cu
 
 ## 11. Testing
 
-- **Automated Unit Tests (`testDebugUnitTest`):** `22` suites, `207` tests, `0` failures, `0` errors, `0` skipped (verified with JDK `25` and a fresh `GRADLE_USER_HOME`).
+- **Automated Unit Tests (`testDebugUnitTest`):** `22` suites, `207` tests, `0` failures, `0` errors, `0` skipped (freshly verified with JDK `25` in an isolated clone without `local.properties`). These are JVM unit tests with fake repositories and do not substitute for live end-to-end backend/device tests.
   - Core & utility: `I18nVerificationTest`, `LocalizationAndThemeConsistencyTest`, `LoggerRedactionTest`, `RolePermissionsTest`, `UiTextTest`
   - Data & domain: `DtoMappersTest`, `BackendDtoAndTimestampMappingTest`, `HighRiskContractRegressionTest`, `LeaseAndInstallmentModelTest`, `FinancialValidatorTest`
   - UI & ViewModels: `ViewModelStateAndPermissionsTest`, `ViewModelSubmissionAndMessageStateTest`, `ConcurrencyCancellationAndFormatterCacheTest`, `ViewModelTenantIsolationTest`, `AuthViewModelTest`, `OrganizationCurrencyInputTest`, `DashboardViewModelTest`, `FinanceViewModelTest`, `LeaseViewModelTest`, `MaintenanceViewModelTest`, `NotificationsViewModelTest`, `PropertyViewModelTest`
-- **Lint (`lintDebug`):** `0` errors, `46` warnings, `0` hints.
-- **Instrumented Tests (`androidTest`):** Includes `ExampleInstrumentedTest.kt`.
+- **Lint (`lintDebug`):** `0` errors, `46` warnings, `0` hints (`ModifierParameter`: 24, `GradleDependency`: 9, `NewerVersionAvailable`: 6, `PluralsCandidate`: 3, `ObsoleteLintCustomCheck`: 1, `OldTargetApi`: 1, `UnusedAttribute`: 1, `AndroidGradlePluginVersion`: 1).
+- **Instrumented Tests (`androidTest`):** Includes `ExampleInstrumentedTest.kt` (context smoke check only; not executed on a device during this documentation update).
 - **SQL Verification Scripts (`supabase/tests/`):**
   - [maintenance_guard_verification.sql](../supabase/tests/maintenance_guard_verification.sql): verifies bidirectional unit maintenance and lease triggers inside a rolled-back transaction.
-  - [rls_and_overlap_verification.sql](../supabase/tests/rls_and_overlap_verification.sql): database consistency and constraint check script (GiST overlap, unique/check constraints, and installment totals) inside a rolled-back transaction.
+  - [rls_and_overlap_verification.sql](../supabase/tests/rls_and_overlap_verification.sql): database consistency and constraint check script (GiST overlap, unique/check constraints, and installment totals) inside a rolled-back transaction; note that despite its filename it does not execute multi-role RLS policy assertions.
+- **More details:** See [testing-and-verification.md](testing-and-verification.md) for per-suite counts and the Verified vs. Unverified matrix.
 
 ---
 
@@ -274,4 +277,48 @@ Stores `active_org_id`, `active_org_name`, `active_org_role`, and `active_org_cu
 
 ## 14. Installation and Setup
 
-See [README.md](../README.md) for the complete setup guide covering prerequisites, Supabase project initialization, applying migrations `001`–`015`, configuring `local.properties`, building and running the app, and executing unit tests and lint.
+See [README.md](../README.md) for the quick-start overview and [setup-and-troubleshooting.md](setup-and-troubleshooting.md) for the complete runbook covering prerequisites, Supabase provisioning, applying migrations `001`–`015`, configuring `local.properties`, building and running the app, executing unit tests and lint, and resolving common errors.
+
+---
+
+## 15. Known Issues and Technical Limitations
+
+### 15.1 Product & Operational Limitations
+- **Online-only:** Requires an active internet connection and configured Supabase backend; no local cache or offline sync queue exists.
+- **No push/scheduled notifications:** Notifications are generated synchronously when opening `NotificationsScreen` (no FCM or `WorkManager`).
+- **No data export:** PDF and CSV exports are not implemented.
+- **No attachments UI:** The `attachments` table and private `organization-files` Storage bucket exist in SQL only; `supabase-storage` is not installed in the client.
+- **No member management UI:** Inviting users, assigning roles, and deactivating memberships are currently done through the Supabase Dashboard.
+- **Release hardening pending:** `isMinifyEnabled = false` and no release signing config is defined in [app/build.gradle.kts](../app/build.gradle.kts).
+
+### 15.2 Unverified Flows & Environments
+- **Clean-room SQL replay:** Applying `supabase/migrations/001`–`015` sequentially to a brand-new empty PostgreSQL 15+ / Supabase database has **not** been executed in this repository audit.
+- **Non-admin roles on device:** Historical live device testing covered `ORG_ADMIN` and cross-organization isolation only; `PROPERTY_MANAGER`, `ACCOUNTANT`, `MAINTENANCE_STAFF`, and `READ_ONLY` are verified via JVM unit tests and static SQL inspection only.
+- **Email sign-up & password reset E2E:** Implemented in code but not verified end-to-end against a live Supabase Auth project.
+- **PR `dependency-review` CI job:** Defined in [android.yml](../.github/workflows/android.yml) for `pull_request` events; unverified until the first pull request runs.
+
+### 15.3 Open Code & SQL Defects (Tracked for a Future Fix Task)
+| Area | Location | Observed Defect |
+|---|---|---|
+| Expense currency | `FinanceRepositoryImpl.kt` | Omits `currency_code` on expense inserts, so PostgreSQL defaults every inserted expense to `'USD'`. |
+| Audit trigger on `expenses` | `008_fix_audit_trigger_enum_comparison.sql` | `process_audit_log()` references `OLD.status` in the generic `ELSE` branch for `UPDATE`, but `expenses` has no `status` column. |
+| Cancelled installment payment | `011_add_payment_date_to_rpc.sql` | `record_installment_payment()` does not reject installments whose status is `'CANCELLED'`. |
+| Payment idempotency retries | `FinanceRepositoryImpl.kt` | Generates a fresh `UUID.randomUUID()` on every submission call rather than reusing one idempotency key per user attempt. |
+| Lease termination DTO | `LeaseDtos.kt` | `TerminateLeaseResultDto.effectiveEndDate` is non-nullable `String` (risking deserialization failure if an RPC returns no date or `ALREADY_TERMINATED`). |
+| Composite FK `ON DELETE SET NULL` | `002_core_tables_and_indexes.sql` | Composite foreign keys `(unit_id, organization_id)` on `expenses` and `(tenant_id, organization_id)` on `maintenance_requests` use `ON DELETE SET NULL`, which conflicts with `NOT NULL organization_id`. |
+| Offline sign-out order | `AuthRepositoryImpl.kt` | `signOut()` calls `supabaseClient.auth.signOut()` before clearing `PreferencesDataStore`, leaving cached org/role intact if remote sign-out fails offline. |
+| Blank `BuildConfig` crash | `SupabaseClientFactory.kt` | Missing `SUPABASE_URL` / `SUPABASE_ANON_KEY` throws an uncaught `IllegalArgumentException` on first lazy client access instead of rendering a configuration screen. |
+| Midnight timezone skew | Client screens vs. `009`/`011` | Android uses device-local `LocalDate.now()` while PostgreSQL evaluates `CURRENT_DATE` in UTC, which can diverge by 1 day near midnight in `UTC+` timezones. |
+| RLS / RPC gaps | `003`, `014`, `015` | `READ_ONLY` is permitted by `is_org_member` on `attachments_insert`, `storage_org_isolation_insert`, and `generate_due_notifications`; `notif_user` omits `is_org_member(organization_id)`; `org_insert` uses `WITH CHECK (true)`; `003` lacks `DROP POLICY IF EXISTS` (non-idempotent re-run); `leases`, `expenses`, and `maintenance_requests` retain broad direct-write policies. |
+
+---
+
+## 16. Future Roadmap (Planned)
+
+*All items below are **Planned** and **not implemented**.*
+
+1. **Bug-fix SQL migration (`016+`, requiring explicit review):** Fix `trg_audit_expenses` (`OLD.status` check), reject `CANCELLED` installments in `record_installment_payment()`, change composite FKs to `ON DELETE SET NULL (column)` syntax, tighten `READ_ONLY` access on `attachments`/`storage`/`generate_due_notifications`, add `is_org_member` to `notifications`, and add true multi-role RLS assertions in `supabase/tests/`.
+2. **Client correctness fixes:** Pass organization `currency_code` on expense inserts, make `TerminateLeaseResultDto.effectiveEndDate` nullable, persist payment idempotency keys across retries, clear local session on offline `signOut()`, add a graceful missing-configuration screen for blank `BuildConfig`, and align UTC/local date validation.
+3. **Decimal money & pagination:** Replace `Double` monetary serialization in DTOs with string-backed `BigDecimal`, and add server-side pagination/joins.
+4. **Release hardening:** Enable `isMinifyEnabled = true`, configure environment-based release signing, tighten `app/proguard-rules.pro`, and test on API 26–34 devices.
+5. **Product features:** In-app member management UI, attachments upload/viewer UI, offline caching, push/scheduled notifications, PDF/CSV exports, and optional Owner/Tenant portal views.
