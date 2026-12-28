@@ -31,7 +31,7 @@ A multi-tenant native Android property management application built with **Kotli
 - [Testing & CI](#testing--ci)
 - [Known Limitations](#known-limitations)
 - [Documentation](#documentation)
-- [AI-Assisted Development](#ai-assisted-development)
+- [AI Usage](#ai-usage)
 - [Contributing](#contributing)
 - [License](#license)
 
@@ -158,7 +158,7 @@ proestate-android/
 │   ├── main/res/                   # values/, values-ar/, values-fa/ (440 keys each), adaptive icon mipmaps
 │   ├── test/                       # 22 JVM unit test suites + FakeRepositories.kt
 │   └── androidTest/                # Instrumented context test (ExampleInstrumentedTest.kt)
-├── design/icon_source.png          # Original Gemini-generated app icon source (preserved unmodified)
+├── design/icon_source.png          # Original application icon source (preserved unmodified)
 ├── docs/                           # Modular EN engineering docs, genuine screenshots & AR manuals
 └── supabase/
     ├── migrations/                 # Immutable SQL migrations 001–015
@@ -235,16 +235,18 @@ Automated JVM tests complement—rather than replace—live device testing again
 | [Setup & Troubleshooting](docs/setup-and-troubleshooting.md) | EN | Fresh-clone Android & Supabase setup and common fixes |
 | [Testing & Verification](docs/testing-and-verification.md) | EN | Suite/lint breakdown, CI jobs & Verified vs. Unverified matrix |
 | [Screenshots Gallery](docs/screenshots/README.md) | EN | All `11` genuine phone screenshots & capture notes |
-| [AI Usage & Attribution](docs/ai-usage.md) | EN | Factual disclosure of AI assistance and icon provenance |
+| [AI Usage](docs/AI_USAGE.md) | EN | Disclosure of AI tools, workflow, exploratory device testing & human review |
 | [Full Technical Reference](docs/PROJECT_FULL_REPORT.md) | EN | Consolidated 16-section engineering reference |
 | [Architecture & Design](docs/02_Architecture_and_Design.md) | AR | Arabic architectural overview |
 | [User & Setup Manual](docs/04_User_Manual.md) | AR | Arabic setup and usage guide |
 
 ---
 
-## AI-Assisted Development
+## AI Usage
 
-AI tools were used responsibly during development and documentation for review support, test assistance, documentation editing, and visual asset creation—including the existing app icon (`design/icon_source.png`), which was generated with **Google Gemini** and preserved unmodified. All code, tests, and documentation were reviewed and verified against the project; see [docs/ai-usage.md](docs/ai-usage.md).
+At the project supervisor's request, four AI models (**Claude Sonnet**, **Google Gemini (Neon)**, **ChatGPT**, and **NVIDIA Nemotron 3 Ultra**) were used under the project owner's direction across planning, implementation, original icon creation, exploratory device testing, and documentation.
+After the AI tools completed their work, the project owner personally reviewed, checked, verified, and approved all outputs and takes responsibility for the final project.
+AI outputs and testing have inherent limits and do not guarantee defect-free software; see [docs/AI_USAGE.md](docs/AI_USAGE.md) for the full disclosure and [Known Limitations](#known-limitations).
 
 ---
 

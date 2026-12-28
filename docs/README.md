@@ -31,7 +31,7 @@ Welcome to the ProEstate documentation hub. Docs are organized by audience so de
 
 | Document | Language | Audience | Summary |
 |---|:---:|---|---|
-| [AI Usage & Attribution](ai-usage.md) | EN | Evaluators / Open-Source Users | Factual disclosure of AI-assisted workflows and Google Gemini app icon provenance |
+| [AI Usage](AI_USAGE.md) | EN | Evaluators / Defense Reviewers | Disclosure of AI tools, collaboration workflow, exploratory device testing, and human review |
 | [Contributing Guidelines](../CONTRIBUTING.md) | EN | Contributors | Branching, Conventional Commits, JDK 25 checks, 3-locale string parity, and migration policy |
 | [MIT License](../LICENSE) | EN | Everyone | License terms — Copyright © 2026 `Eng0Hasan` |
 

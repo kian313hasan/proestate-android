@@ -41,7 +41,7 @@
 | Purpose | Multi-tenant real-estate portfolio, lease, installment, payment, expense, maintenance, and audit-log management |
 | License | MIT ([LICENSE](../LICENSE)) |
 
-Related documentation: [README.md](../README.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [Documentation Hub](README.md), [Architecture Guide](architecture.md), [Database Architecture](database-architecture.md), [Setup & Troubleshooting](setup-and-troubleshooting.md), [Testing & Verification](testing-and-verification.md), [AI Usage](ai-usage.md), [02_Architecture_and_Design.md](02_Architecture_and_Design.md) (Arabic), [04_User_Manual.md](04_User_Manual.md) (Arabic).
+Related documentation: [README.md](../README.md), [CONTRIBUTING.md](../CONTRIBUTING.md), [Documentation Hub](README.md), [Architecture Guide](architecture.md), [Database Architecture](database-architecture.md), [Setup & Troubleshooting](setup-and-troubleshooting.md), [Testing & Verification](testing-and-verification.md), [AI Usage](AI_USAGE.md), [02_Architecture_and_Design.md](02_Architecture_and_Design.md) (Arabic), [04_User_Manual.md](04_User_Manual.md) (Arabic).
 
 ---
 
@@ -91,7 +91,7 @@ Routing is managed directly with Compose state inside [MainActivity.kt](../app/s
 | Android resources (`app/src/main/res`) | `39` | `12` string XMLs (`440` keys x `3` locales), `colors.xml`, `themes.xml`, `3` XML configs, `2` adaptive icon XMLs, `20` mipmap PNGs |
 | Automated tests (`app/src/test` + `androidTest`) | `24` | `22` unit-test suites + `FakeRepositories.kt` + `ExampleInstrumentedTest.kt` |
 | Supabase (`supabase/`) | `17` | `15` migrations (`001`–`015`), `2` SQL verification scripts |
-| Documentation (`docs/`) | `21` | `10` Markdown guides (`README.md`, `architecture.md`, `database-architecture.md`, `setup-and-troubleshooting.md`, `testing-and-verification.md`, `ai-usage.md`, `screenshots/README.md`, `PROJECT_FULL_REPORT.md`, `02_Architecture_and_Design.md`, `04_User_Manual.md`) + `11` genuine phone screenshots (`docs/screenshots/*.png`) |
+| Documentation (`docs/`) | `21` | `10` Markdown guides (`README.md`, `architecture.md`, `database-architecture.md`, `setup-and-troubleshooting.md`, `testing-and-verification.md`, `AI_USAGE.md`, `screenshots/README.md`, `PROJECT_FULL_REPORT.md`, `02_Architecture_and_Design.md`, `04_User_Manual.md`) + `11` genuine phone screenshots (`docs/screenshots/*.png`) |
 
 ---
 
